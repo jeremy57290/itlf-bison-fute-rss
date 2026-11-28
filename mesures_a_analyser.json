@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T11:53:23.959999+00:00",
+  "generated_at": "2026-11-28T19:12:59.081052+00:00",
   "purpose": "Diagnostic of unrecognized DATEX types; some explicitly coded lane/contraflow measures are now published",
-  "count": 4,
+  "count": 3,
   "records": [
     {
       "situation_id": "261013-000532",
@@ -752,407 +752,49 @@
       ]
     },
     {
-      "situation_id": "261128-000224",
-      "record_id": "261128-000224-102",
-      "record_type": "ns2:GeneralNetworkManagement",
-      "department": "57",
-      "road": "",
+      "situation_id": "261128-001527",
+      "record_id": "261128-001527-1",
+      "record_type": "ns2:WeatherRelatedRoadConditions",
+      "department": "88",
+      "road": "N66",
       "coordinates": [
-        5.970536,
-        49.388996
+        6.6959634,
+        47.907257
       ],
       "validity_status": "definedByValidityTimeSpec",
       "details": [
-        "Fermeture de bretelle pour réparation de glissières suite accident. La mesure est obligatoire",
-        "situé 3453 m à l'est de Aumetz",
-        "sur bretelle d'entrée"
+        "Traitement en cours",
+        "début : situé 8409 m à l'est de Remiremont, fin : situé 6028 m à l'ouest de Le Thillot",
+        "Rupt-sur-Moselle"
       ],
       "record_fields": [
         {
           "tag": "situationRecord",
           "value": "",
           "attributes": {
-            "type": "ns2:GeneralNetworkManagement",
-            "id": "261128-000224-102",
-            "version": "4"
-          }
-        },
-        {
-          "tag": "situationRecordCreationReference",
-          "value": "EVE_DIRE_Myrabel-S-261128-0008-EVE_DIRE_Myrabel-SR-261128-000010",
-          "attributes": {}
-        },
-        {
-          "tag": "situationRecordCreationTime",
-          "value": "2026-11-28T06:39:53.324+01:00",
-          "attributes": {}
-        },
-        {
-          "tag": "situationRecordObservationTime",
-          "value": "2026-11-28T11:58:01.651+01:00",
-          "attributes": {}
-        },
-        {
-          "tag": "situationRecordVersionTime",
-          "value": "2026-11-28T11:58:03.104+01:00",
-          "attributes": {}
-        },
-        {
-          "tag": "situationRecordFirstSupplierVersionTime",
-          "value": "2026-11-28T06:39:53.324+01:00",
-          "attributes": {}
-        },
-        {
-          "tag": "probabilityOfOccurrence",
-          "value": "certain",
-          "attributes": {}
-        },
-        {
-          "tag": "sourceIdentification",
-          "value": "Direction interdépartementale des routes/DIR Est",
-          "attributes": {}
-        },
-        {
-          "tag": "sourceType",
-          "value": "mobileTelephoneCaller",
-          "attributes": {}
-        },
-        {
-          "tag": "reliable",
-          "value": "true",
-          "attributes": {}
-        },
-        {
-          "tag": "validityStatus",
-          "value": "definedByValidityTimeSpec",
-          "attributes": {}
-        },
-        {
-          "tag": "overallStartTime",
-          "value": "2026-11-28T06:39:53.123+01:00",
-          "attributes": {}
-        },
-        {
-          "tag": "numberOfLanesRestricted",
-          "value": "0",
-          "attributes": {}
-        },
-        {
-          "tag": "originalNumberOfLanes",
-          "value": "2",
-          "attributes": {}
-        },
-        {
-          "tag": "value",
-          "value": "Fermeture de bretelle pour réparation de glissières suite accident. La mesure est obligatoire",
-          "attributes": {
-            "lang": "fr"
-          }
-        },
-        {
-          "tag": "commentType",
-          "value": "description",
-          "attributes": {}
-        },
-        {
-          "tag": "value",
-          "value": "situé 3453 m à l'est de Aumetz",
-          "attributes": {
-            "lang": "fr"
-          }
-        },
-        {
-          "tag": "commentType",
-          "value": "locationDescriptor",
-          "attributes": {}
-        },
-        {
-          "tag": "value",
-          "value": "Hors voie de circulation",
-          "attributes": {
-            "lang": "fr"
-          }
-        },
-        {
-          "tag": "commentType",
-          "value": "locationDescriptor",
-          "attributes": {}
-        },
-        {
-          "tag": "value",
-          "value": "GE_DIRE/Service régional d’exploitation Grand Est (SREX)/District Nancy/CEI Fléville",
-          "attributes": {
-            "lang": "fr"
-          }
-        },
-        {
-          "tag": "commentType",
-          "value": "locationDescriptor",
-          "attributes": {}
-        },
-        {
-          "tag": "value",
-          "value": "sur bretelle d'entrée",
-          "attributes": {
-            "lang": "fr"
-          }
-        },
-        {
-          "tag": "commentType",
-          "value": "locationDescriptor",
-          "attributes": {}
-        },
-        {
-          "tag": "value",
-          "value": "De Metz vers Longwy",
-          "attributes": {
-            "lang": "fr"
-          }
-        },
-        {
-          "tag": "commentType",
-          "value": "locationDescriptor",
-          "attributes": {}
-        },
-        {
-          "tag": "groupOfLocations",
-          "value": "",
-          "attributes": {
-            "type": "ns2:Point"
-          }
-        },
-        {
-          "tag": "externalLocationCode",
-          "value": "57A903035_2D--0",
-          "attributes": {}
-        },
-        {
-          "tag": "externalReferencingSystem",
-          "value": "TipiBretelle",
-          "attributes": {}
-        },
-        {
-          "tag": "carriageway",
-          "value": "entrySlipRoad",
-          "attributes": {}
-        },
-        {
-          "tag": "lengthAffected",
-          "value": "0.0",
-          "attributes": {}
-        },
-        {
-          "tag": "tpegPointLocation",
-          "value": "",
-          "attributes": {
-            "type": "ns2:TpegSimplePoint"
-          }
-        },
-        {
-          "tag": "tpegDirection",
-          "value": "westBound",
-          "attributes": {}
-        },
-        {
-          "tag": "tpegSimplePointLocationType",
-          "value": "nonLinkedPoint",
-          "attributes": {}
-        },
-        {
-          "tag": "point",
-          "value": "",
-          "attributes": {
-            "type": "ns2:TpegNonJunctionPoint"
-          }
-        },
-        {
-          "tag": "latitude",
-          "value": "49.388996",
-          "attributes": {}
-        },
-        {
-          "tag": "longitude",
-          "value": "5.970536",
-          "attributes": {}
-        },
-        {
-          "tag": "value",
-          "value": "Boulange",
-          "attributes": {
-            "lang": "fr"
-          }
-        },
-        {
-          "tag": "tpegOtherPointDescriptorType",
-          "value": "townName",
-          "attributes": {}
-        },
-        {
-          "tag": "value",
-          "value": "A30",
-          "attributes": {
-            "lang": "fr"
-          }
-        },
-        {
-          "tag": "tpegOtherPointDescriptorType",
-          "value": "linkName",
-          "attributes": {}
-        },
-        {
-          "tag": "alertCPoint",
-          "value": "",
-          "attributes": {
-            "type": "ns2:AlertCMethod4Point"
-          }
-        },
-        {
-          "tag": "alertCLocationCountryCode",
-          "value": "F",
-          "attributes": {}
-        },
-        {
-          "tag": "alertCLocationTableNumber",
-          "value": "32",
-          "attributes": {}
-        },
-        {
-          "tag": "alertCLocationTableVersion",
-          "value": "11.0",
-          "attributes": {}
-        },
-        {
-          "tag": "alertCDirectionCoded",
-          "value": "positive",
-          "attributes": {}
-        },
-        {
-          "tag": "value",
-          "value": "Aumetz",
-          "attributes": {
-            "lang": "fr"
-          }
-        },
-        {
-          "tag": "specificLocation",
-          "value": "21966",
-          "attributes": {}
-        },
-        {
-          "tag": "offsetDistance",
-          "value": "3453",
-          "attributes": {}
-        },
-        {
-          "tag": "directionRelativeAtPoint",
-          "value": "aligned",
-          "attributes": {}
-        },
-        {
-          "tag": "value",
-          "value": "A30",
-          "attributes": {
-            "lang": "fr"
-          }
-        },
-        {
-          "tag": "distanceAlongLinearElement",
-          "value": "",
-          "attributes": {
-            "type": "ns2:DistanceFromLinearElementReferent"
-          }
-        },
-        {
-          "tag": "distanceAlong",
-          "value": "710.0",
-          "attributes": {}
-        },
-        {
-          "tag": "referentIdentifier",
-          "value": "57PR21D",
-          "attributes": {}
-        },
-        {
-          "tag": "referentType",
-          "value": "referenceMarker",
-          "attributes": {}
-        },
-        {
-          "tag": "safetyRelatedMessage",
-          "value": "false",
-          "attributes": {}
-        },
-        {
-          "tag": "complianceOption",
-          "value": "mandatory",
-          "attributes": {}
-        },
-        {
-          "tag": "generalNetworkManagementType",
-          "value": "other",
-          "attributes": {}
-        }
-      ],
-      "situation_fields": [
-        {
-          "tag": "overallSeverity",
-          "value": "medium"
-        },
-        {
-          "tag": "situationVersionTime",
-          "value": "2026-11-28T11:58:03.104+01:00"
-        }
-      ]
-    },
-    {
-      "situation_id": "261128-000224",
-      "record_id": "261128-000224-103",
-      "record_type": "ns2:GeneralNetworkManagement",
-      "department": "57",
-      "road": "",
-      "coordinates": [
-        5.984505,
-        49.39147
-      ],
-      "validity_status": "definedByValidityTimeSpec",
-      "details": [
-        "Suite travaux de réparation de glissières. La mesure est obligatoire",
-        "situé 3184 m à l'ouest de Fontoy",
-        "sur bretelle d'entrée"
-      ],
-      "record_fields": [
-        {
-          "tag": "situationRecord",
-          "value": "",
-          "attributes": {
-            "type": "ns2:GeneralNetworkManagement",
-            "id": "261128-000224-103",
+            "type": "ns2:WeatherRelatedRoadConditions",
+            "id": "261128-001527-1",
             "version": "1"
           }
         },
         {
-          "tag": "situationRecordCreationReference",
-          "value": "EVE_DIRE_Myrabel-S-261128-0008-EVE_DIRE_Myrabel-SR-261128-000033",
-          "attributes": {}
-        },
-        {
           "tag": "situationRecordCreationTime",
-          "value": "2026-11-28T11:58:00.842+01:00",
+          "value": "2026-11-28T19:00:09.502+01:00",
           "attributes": {}
         },
         {
           "tag": "situationRecordObservationTime",
-          "value": "2026-11-28T11:58:01.868+01:00",
+          "value": "2026-11-28T19:00:01.897+01:00",
           "attributes": {}
         },
         {
           "tag": "situationRecordVersionTime",
-          "value": "2026-11-28T11:58:03.104+01:00",
+          "value": "2026-11-28T19:00:10.156+01:00",
           "attributes": {}
         },
         {
           "tag": "situationRecordFirstSupplierVersionTime",
-          "value": "2026-11-28T11:58:00.842+01:00",
+          "value": "2026-11-28T19:00:09.502+01:00",
           "attributes": {}
         },
         {
@@ -1167,7 +809,7 @@
         },
         {
           "tag": "sourceType",
-          "value": "mobileTelephoneCaller",
+          "value": "roadOperatorPatrol",
           "attributes": {}
         },
         {
@@ -1182,34 +824,24 @@
         },
         {
           "tag": "overallStartTime",
-          "value": "2026-11-28T11:58:00.669+01:00",
-          "attributes": {}
-        },
-        {
-          "tag": "numberOfLanesRestricted",
-          "value": "0",
-          "attributes": {}
-        },
-        {
-          "tag": "originalNumberOfLanes",
-          "value": "2",
+          "value": "2026-11-28T19:00:01.897+01:00",
           "attributes": {}
         },
         {
           "tag": "value",
-          "value": "Suite travaux de réparation de glissières. La mesure est obligatoire",
+          "value": "Traitement en cours",
           "attributes": {
             "lang": "fr"
           }
         },
         {
           "tag": "commentType",
-          "value": "description",
+          "value": "internalNote",
           "attributes": {}
         },
         {
           "tag": "value",
-          "value": "situé 3184 m à l'ouest de Fontoy",
+          "value": "Point particulier : début : situé 8409 m à l'est de Remiremont, fin : situé 6028 m à l'ouest de Le Thillot",
           "attributes": {
             "lang": "fr"
           }
@@ -1221,43 +853,7 @@
         },
         {
           "tag": "value",
-          "value": "Hors voie de circulation",
-          "attributes": {
-            "lang": "fr"
-          }
-        },
-        {
-          "tag": "commentType",
-          "value": "locationDescriptor",
-          "attributes": {}
-        },
-        {
-          "tag": "value",
-          "value": "GE_DIRE/Service régional d’exploitation Grand Est (SREX)/District Nancy/CEI Fléville",
-          "attributes": {
-            "lang": "fr"
-          }
-        },
-        {
-          "tag": "commentType",
-          "value": "locationDescriptor",
-          "attributes": {}
-        },
-        {
-          "tag": "value",
-          "value": "sur bretelle d'entrée",
-          "attributes": {
-            "lang": "fr"
-          }
-        },
-        {
-          "tag": "commentType",
-          "value": "locationDescriptor",
-          "attributes": {}
-        },
-        {
-          "tag": "value",
-          "value": "De Longwy vers Metz",
+          "value": "GE_DIRE/Service régional d’exploitation Grand Est (SREX)/District Nancy/CEI Saint Nabord",
           "attributes": {
             "lang": "fr"
           }
@@ -1271,48 +867,21 @@
           "tag": "groupOfLocations",
           "value": "",
           "attributes": {
-            "type": "ns2:Point"
-          }
-        },
-        {
-          "tag": "externalLocationCode",
-          "value": "57A903035_4D--0",
-          "attributes": {}
-        },
-        {
-          "tag": "externalReferencingSystem",
-          "value": "TipiBretelle",
-          "attributes": {}
-        },
-        {
-          "tag": "carriageway",
-          "value": "entrySlipRoad",
-          "attributes": {}
-        },
-        {
-          "tag": "lengthAffected",
-          "value": "0.0",
-          "attributes": {}
-        },
-        {
-          "tag": "tpegPointLocation",
-          "value": "",
-          "attributes": {
-            "type": "ns2:TpegSimplePoint"
+            "type": "ns2:Linear"
           }
         },
         {
           "tag": "tpegDirection",
-          "value": "eastBound",
+          "value": "bothWays",
           "attributes": {}
         },
         {
-          "tag": "tpegSimplePointLocationType",
-          "value": "nonLinkedPoint",
+          "tag": "tpegLinearLocationType",
+          "value": "segment",
           "attributes": {}
         },
         {
-          "tag": "point",
+          "tag": "to",
           "value": "",
           "attributes": {
             "type": "ns2:TpegNonJunctionPoint"
@@ -1320,17 +889,17 @@
         },
         {
           "tag": "latitude",
-          "value": "49.39147",
+          "value": "47.907257",
           "attributes": {}
         },
         {
           "tag": "longitude",
-          "value": "5.984505",
+          "value": "6.6959634",
           "attributes": {}
         },
         {
           "tag": "value",
-          "value": "Boulange",
+          "value": "Rupt-sur-Moselle",
           "attributes": {
             "lang": "fr"
           }
@@ -1342,7 +911,7 @@
         },
         {
           "tag": "value",
-          "value": "A30",
+          "value": "N66",
           "attributes": {
             "lang": "fr"
           }
@@ -1353,10 +922,51 @@
           "attributes": {}
         },
         {
-          "tag": "alertCPoint",
+          "tag": "from",
           "value": "",
           "attributes": {
-            "type": "ns2:AlertCMethod4Point"
+            "type": "ns2:TpegNonJunctionPoint"
+          }
+        },
+        {
+          "tag": "latitude",
+          "value": "47.9432",
+          "attributes": {}
+        },
+        {
+          "tag": "longitude",
+          "value": "6.6314454",
+          "attributes": {}
+        },
+        {
+          "tag": "value",
+          "value": "Rupt-sur-Moselle",
+          "attributes": {
+            "lang": "fr"
+          }
+        },
+        {
+          "tag": "tpegOtherPointDescriptorType",
+          "value": "townName",
+          "attributes": {}
+        },
+        {
+          "tag": "value",
+          "value": "N66",
+          "attributes": {
+            "lang": "fr"
+          }
+        },
+        {
+          "tag": "tpegOtherPointDescriptorType",
+          "value": "linkName",
+          "attributes": {}
+        },
+        {
+          "tag": "alertCLinear",
+          "value": "",
+          "attributes": {
+            "type": "ns2:AlertCMethod4Linear"
           }
         },
         {
@@ -1376,40 +986,55 @@
         },
         {
           "tag": "alertCDirectionCoded",
-          "value": "negative",
+          "value": "both",
           "attributes": {}
         },
         {
           "tag": "value",
-          "value": "Fontoy",
+          "value": "Le Thillot",
           "attributes": {
             "lang": "fr"
           }
         },
         {
           "tag": "specificLocation",
-          "value": "43144",
+          "value": "43090",
           "attributes": {}
         },
         {
           "tag": "offsetDistance",
-          "value": "3184",
-          "attributes": {}
-        },
-        {
-          "tag": "directionRelativeAtPoint",
-          "value": "opposite",
+          "value": "6028",
           "attributes": {}
         },
         {
           "tag": "value",
-          "value": "A30",
+          "value": "Remiremont",
           "attributes": {
             "lang": "fr"
           }
         },
         {
-          "tag": "distanceAlongLinearElement",
+          "tag": "specificLocation",
+          "value": "43088",
+          "attributes": {}
+        },
+        {
+          "tag": "offsetDistance",
+          "value": "8409",
+          "attributes": {}
+        },
+        {
+          "tag": "directionRelativeOnLinearSection",
+          "value": "both",
+          "attributes": {}
+        },
+        {
+          "tag": "roadNumber",
+          "value": "N0066",
+          "attributes": {}
+        },
+        {
+          "tag": "fromPoint",
           "value": "",
           "attributes": {
             "type": "ns2:DistanceFromLinearElementReferent"
@@ -1417,12 +1042,34 @@
         },
         {
           "tag": "distanceAlong",
-          "value": "999.0",
+          "value": "0.0",
           "attributes": {}
         },
         {
           "tag": "referentIdentifier",
-          "value": "57PR20G",
+          "value": "88PR18U",
+          "attributes": {}
+        },
+        {
+          "tag": "referentType",
+          "value": "referenceMarker",
+          "attributes": {}
+        },
+        {
+          "tag": "toPoint",
+          "value": "",
+          "attributes": {
+            "type": "ns2:DistanceFromLinearElementReferent"
+          }
+        },
+        {
+          "tag": "distanceAlong",
+          "value": "0.0",
+          "attributes": {}
+        },
+        {
+          "tag": "referentIdentifier",
+          "value": "88PR11D",
           "attributes": {}
         },
         {
@@ -1432,17 +1079,17 @@
         },
         {
           "tag": "safetyRelatedMessage",
-          "value": "false",
+          "value": "true",
           "attributes": {}
         },
         {
-          "tag": "complianceOption",
-          "value": "mandatory",
+          "tag": "drivingConditionType",
+          "value": "passableWithCare",
           "attributes": {}
         },
         {
-          "tag": "generalNetworkManagementType",
-          "value": "other",
+          "tag": "weatherRelatedRoadConditionType",
+          "value": "blackIce",
           "attributes": {}
         }
       ],
@@ -1453,7 +1100,7 @@
         },
         {
           "tag": "situationVersionTime",
-          "value": "2026-11-28T11:58:03.104+01:00"
+          "value": "2026-11-28T19:00:10.156+01:00"
         }
       ]
     }

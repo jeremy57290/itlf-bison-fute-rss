@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-11-28T11:53:23.980229+00:00",
-  "accepted": 8,
+  "generated_at": "2026-11-28T19:12:59.083045+00:00",
+  "accepted": 11,
   "management_published_records": {
     "lane": 1
   },
   "management_published_situations": 1,
   "rejected_by_reason": {
-    "unrecognized_category": 170,
-    "inactive_or_outside_validity": 69,
-    "outside_department": 92
+    "unrecognized_category": 172,
+    "inactive_or_outside_validity": 72,
+    "outside_department": 115
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 75,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 76,
     "ns2:ReroutingManagement": 34,
     "ns2:GeneralNetworkManagement": 22,
     "ns2:SpeedManagement": 20,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 9,
-    "ns2:WeatherRelatedRoadConditions": 7,
+    "ns2:WeatherRelatedRoadConditions": 8,
     "ns2:RoadsideServiceDisruption": 1,
     "ns2:PublicEvent": 1,
-    "ns2:OperatorAction": 1
+    "ns2:NonWeatherRelatedRoadConditions": 1
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 69
+    "definedByValidityTimeSpec": 72
   },
   "unknown_types_in_lorraine": {
     "ns2:RoadOrCarriagewayOrLaneManagement": 2,
-    "ns2:GeneralNetworkManagement": 2
+    "ns2:WeatherRelatedRoadConditions": 1
   },
   "unknown_types_in_lorraine_examples": {
     "ns2:RoadOrCarriagewayOrLaneManagement": [
@@ -61,51 +61,35 @@
         ]
       }
     ],
-    "ns2:GeneralNetworkManagement": [
+    "ns2:WeatherRelatedRoadConditions": [
       {
-        "situation_id": "261128-000224",
-        "record_id": "261128-000224-102",
-        "department": "57",
-        "road": "",
+        "situation_id": "261128-001527",
+        "record_id": "261128-001527-1",
+        "department": "88",
+        "road": "N66",
         "town": "",
         "coordinates": [
-          5.970536,
-          49.388996
+          6.6959634,
+          47.907257
         ],
         "details": [
-          "Fermeture de bretelle pour réparation de glissières suite accident. La mesure est obligatoire",
-          "situé 3453 m à l'est de Aumetz"
-        ]
-      },
-      {
-        "situation_id": "261128-000224",
-        "record_id": "261128-000224-103",
-        "department": "57",
-        "road": "",
-        "town": "",
-        "coordinates": [
-          5.984505,
-          49.39147
-        ],
-        "details": [
-          "Suite travaux de réparation de glissières. La mesure est obligatoire",
-          "situé 3184 m à l'ouest de Fontoy"
+          "Traitement en cours",
+          "début : situé 8409 m à l'est de Remiremont, fin : situé 6028 m à l'ouest de Le Thillot"
         ]
       }
     ]
   },
   "unknown_types_inactive": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 22,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 23,
     "ns2:ReroutingManagement": 15,
     "ns2:SpeedManagement": 6,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 3,
     "ns2:GeneralNetworkManagement": 2,
     "ns2:WeatherRelatedRoadConditions": 1,
-    "ns2:PublicEvent": 1,
-    "ns2:OperatorAction": 1
+    "ns2:PublicEvent": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 115
+    "outside_department": 118
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
