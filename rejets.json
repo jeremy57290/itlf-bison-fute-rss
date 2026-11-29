@@ -1,32 +1,30 @@
 {
-  "generated_at": "2026-11-28T19:12:59.083045+00:00",
-  "accepted": 11,
+  "generated_at": "2026-11-29T00:39:43.878039+00:00",
+  "accepted": 4,
   "management_published_records": {
     "lane": 1
   },
   "management_published_situations": 1,
   "rejected_by_reason": {
-    "unrecognized_category": 172,
-    "inactive_or_outside_validity": 72,
-    "outside_department": 115
+    "unrecognized_category": 169,
+    "inactive_or_outside_validity": 69,
+    "outside_department": 84
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 76,
-    "ns2:ReroutingManagement": 34,
-    "ns2:GeneralNetworkManagement": 22,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 77,
+    "ns2:ReroutingManagement": 35,
     "ns2:SpeedManagement": 20,
+    "ns2:GeneralNetworkManagement": 19,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 9,
-    "ns2:WeatherRelatedRoadConditions": 8,
+    "ns2:WeatherRelatedRoadConditions": 7,
     "ns2:RoadsideServiceDisruption": 1,
-    "ns2:PublicEvent": 1,
-    "ns2:NonWeatherRelatedRoadConditions": 1
+    "ns2:PublicEvent": 1
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 72
+    "definedByValidityTimeSpec": 69
   },
   "unknown_types_in_lorraine": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 2,
-    "ns2:WeatherRelatedRoadConditions": 1
+    "ns2:RoadOrCarriagewayOrLaneManagement": 2
   },
   "unknown_types_in_lorraine_examples": {
     "ns2:RoadOrCarriagewayOrLaneManagement": [
@@ -60,36 +58,18 @@
           "situé 187 m au sud de Pont-à-Mousson"
         ]
       }
-    ],
-    "ns2:WeatherRelatedRoadConditions": [
-      {
-        "situation_id": "261128-001527",
-        "record_id": "261128-001527-1",
-        "department": "88",
-        "road": "N66",
-        "town": "",
-        "coordinates": [
-          6.6959634,
-          47.907257
-        ],
-        "details": [
-          "Traitement en cours",
-          "début : situé 8409 m à l'est de Remiremont, fin : situé 6028 m à l'ouest de Le Thillot"
-        ]
-      }
     ]
   },
   "unknown_types_inactive": {
     "ns2:RoadOrCarriagewayOrLaneManagement": 23,
-    "ns2:ReroutingManagement": 15,
+    "ns2:ReroutingManagement": 16,
     "ns2:SpeedManagement": 6,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 3,
     "ns2:GeneralNetworkManagement": 2,
-    "ns2:WeatherRelatedRoadConditions": 1,
-    "ns2:PublicEvent": 1
+    "ns2:WeatherRelatedRoadConditions": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 118
+    "outside_department": 116
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
