@@ -1,27 +1,28 @@
 {
-  "generated_at": "2026-12-05T01:28:15.967042+00:00",
-  "accepted": 3,
+  "generated_at": "2026-12-05T09:35:56.596462+00:00",
+  "accepted": 5,
   "management_published_records": {
     "lane": 1
   },
   "management_published_situations": 1,
   "rejected_by_reason": {
-    "unrecognized_category": 202,
-    "outside_department": 73,
-    "inactive_or_outside_validity": 61
+    "unrecognized_category": 212,
+    "outside_department": 86,
+    "inactive_or_outside_validity": 62
   },
   "unrecognized_types": {
     "ns2:RoadOrCarriagewayOrLaneManagement": 70,
     "ns2:ReroutingManagement": 46,
-    "ns2:PoorEnvironmentConditions": 30,
+    "ns2:PoorEnvironmentConditions": 40,
     "ns2:SpeedManagement": 21,
-    "ns2:GeneralNetworkManagement": 17,
+    "ns2:GeneralNetworkManagement": 16,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 10,
     "ns2:WeatherRelatedRoadConditions": 7,
-    "ns2:RoadsideServiceDisruption": 1
+    "ns2:RoadsideServiceDisruption": 1,
+    "ns2:NonWeatherRelatedRoadConditions": 1
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 58,
+    "definedByValidityTimeSpec": 59,
     "suspended": 3
   },
   "unknown_types_in_lorraine": {
@@ -62,7 +63,6 @@
     ]
   },
   "unknown_types_inactive": {
-    "ns2:PoorEnvironmentConditions": 30,
     "ns2:ReroutingManagement": 29,
     "ns2:RoadOrCarriagewayOrLaneManagement": 25,
     "ns2:SpeedManagement": 7,
@@ -71,7 +71,7 @@
     "ns2:WeatherRelatedRoadConditions": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 101
+    "outside_department": 141
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
