@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-07T14:39:58.835480+00:00",
-  "accepted": 14,
+  "generated_at": "2026-12-08T03:47:57.265595+00:00",
+  "accepted": 6,
   "management_published_records": {
     "lane": 1,
     "contraflow": 1
   },
   "management_published_situations": 2,
   "rejected_by_reason": {
-    "unrecognized_category": 275,
-    "outside_department": 188,
-    "inactive_or_outside_validity": 53
+    "unrecognized_category": 231,
+    "outside_department": 130,
+    "inactive_or_outside_validity": 49
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 117,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 86,
     "ns2:ReroutingManagement": 54,
-    "ns2:PoorEnvironmentConditions": 44,
-    "ns2:GeneralNetworkManagement": 21,
+    "ns2:PoorEnvironmentConditions": 30,
     "ns2:SpeedManagement": 21,
+    "ns2:GeneralNetworkManagement": 18,
+    "ns2:WeatherRelatedRoadConditions": 10,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 10,
-    "ns2:WeatherRelatedRoadConditions": 7,
-    "ns2:RoadsideServiceDisruption": 1
+    "ns2:RoadsideServiceDisruption": 2
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 50,
+    "definedByValidityTimeSpec": 46,
     "suspended": 3
   },
   "unknown_types_in_lorraine": {
     "ns2:RoadOrCarriagewayOrLaneManagement": 3,
-    "ns2:GeneralNetworkManagement": 2
+    "ns2:WeatherRelatedRoadConditions": 1
   },
   "unknown_types_in_lorraine_examples": {
     "ns2:RoadOrCarriagewayOrLaneManagement": [
@@ -77,49 +77,34 @@
         ]
       }
     ],
-    "ns2:GeneralNetworkManagement": [
+    "ns2:WeatherRelatedRoadConditions": [
       {
-        "situation_id": "261207-000833",
-        "record_id": "261207-000833-102",
-        "department": "57",
-        "road": "",
+        "situation_id": "261208-000099",
+        "record_id": "261208-000099-1",
+        "department": "88",
+        "road": "N59",
         "town": "",
         "coordinates": [
-          6.1259217,
-          49.099
+          6.932543,
+          48.28594
         ],
         "details": [
-          "La mesure est obligatoire",
-          "situé 622 m au nord de Moulins"
-        ]
-      },
-      {
-        "situation_id": "261207-000833",
-        "record_id": "261207-000833-103",
-        "department": "57",
-        "road": "",
-        "town": "",
-        "coordinates": [
-          6.11837,
-          49.09775
-        ],
-        "details": [
-          "La mesure est obligatoire",
-          "situé 31 m au nord de Moulins"
+          "Traitement en cours",
+          "début : situé 18424 m à l'est de Lunéville, fin : situé 4478 m à l'ouest de Saint-Dié"
         ]
       }
     ]
   },
   "unknown_types_inactive": {
-    "ns2:ReroutingManagement": 32,
-    "ns2:RoadOrCarriagewayOrLaneManagement": 26,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 25,
+    "ns2:ReroutingManagement": 18,
     "ns2:SpeedManagement": 5,
     "ns2:GeneralNetworkManagement": 3,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 2,
     "ns2:WeatherRelatedRoadConditions": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 201
+    "outside_department": 173
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
