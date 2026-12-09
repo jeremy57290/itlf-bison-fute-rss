@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-08T14:56:51.199102+00:00",
-  "accepted": 12,
+  "generated_at": "2026-12-09T01:09:14.364229+00:00",
+  "accepted": 9,
   "management_published_records": {
     "lane": 1,
     "contraflow": 1
   },
   "management_published_situations": 2,
   "rejected_by_reason": {
-    "unrecognized_category": 262,
-    "outside_department": 227,
-    "inactive_or_outside_validity": 45
+    "unrecognized_category": 232,
+    "outside_department": 146,
+    "inactive_or_outside_validity": 37
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 112,
-    "ns2:ReroutingManagement": 56,
-    "ns2:PoorEnvironmentConditions": 30,
-    "ns2:SpeedManagement": 23,
-    "ns2:GeneralNetworkManagement": 20,
-    "ns2:GeneralInstructionOrMessageToRoadUsers": 11,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 83,
+    "ns2:ReroutingManagement": 47,
+    "ns2:PoorEnvironmentConditions": 43,
+    "ns2:SpeedManagement": 22,
+    "ns2:GeneralNetworkManagement": 18,
+    "ns2:GeneralInstructionOrMessageToRoadUsers": 10,
     "ns2:WeatherRelatedRoadConditions": 7,
-    "ns2:RoadsideServiceDisruption": 2,
-    "ns2:DisturbanceActivity": 1
+    "ns2:RoadsideServiceDisruption": 1,
+    "ns2:NonWeatherRelatedRoadConditions": 1
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 42,
+    "definedByValidityTimeSpec": 34,
     "suspended": 3
   },
   "unknown_types_in_lorraine": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 3,
-    "ns2:GeneralNetworkManagement": 1
+    "ns2:PoorEnvironmentConditions": 13,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 3
   },
   "unknown_types_in_lorraine_examples": {
     "ns2:RoadOrCarriagewayOrLaneManagement": [
@@ -78,34 +78,94 @@
         ]
       }
     ],
-    "ns2:GeneralNetworkManagement": [
+    "ns2:PoorEnvironmentConditions": [
       {
-        "situation_id": "261208-000565",
-        "record_id": "261208-000565-1",
-        "department": "54",
-        "road": "",
+        "situation_id": "261208-002190",
+        "record_id": "261208-002190-1",
+        "department": "55",
+        "road": "N4",
         "town": "",
         "coordinates": [
-          6.537317,
-          48.567013
+          5.7498174,
+          48.679844
         ],
         "details": [
-          "La mesure est obligatoire",
-          "situé 185 m à l'est de Lunéville"
+          "début : situé 0 m à l'ouest de Lunéville Château, fin : situé 1936 m à l'est de Pagny-sur-Meuse",
+          "Pagny-sur-Meuse"
+        ]
+      },
+      {
+        "situation_id": "261208-002190",
+        "record_id": "261208-002190-2",
+        "department": "54",
+        "road": "A33",
+        "town": "",
+        "coordinates": [
+          6.374657,
+          48.60492
+        ],
+        "details": [
+          "début : situé 0 m à l'est de Nancy Laxou, fin : situé 9 m à l'ouest de Lunéville Château",
+          "GE_DIRE"
+        ]
+      },
+      {
+        "situation_id": "261208-002190",
+        "record_id": "261208-002190-3",
+        "department": "88",
+        "road": "N59",
+        "town": "",
+        "coordinates": [
+          6.821117,
+          48.403065
+        ],
+        "details": [
+          "début : situé 0 m à l'est de Lunéville, fin : situé 80 m à l'ouest de Raon-l'Étape",
+          "Raon-l'Étape"
+        ]
+      },
+      {
+        "situation_id": "261208-002190",
+        "record_id": "261208-002190-4",
+        "department": "54",
+        "road": "N4",
+        "town": "",
+        "coordinates": [
+          6.374657,
+          48.60492
+        ],
+        "details": [
+          "début : situé 1936 m à l'est de Pagny-sur-Meuse, fin : situé 0 m à l'ouest de Lunéville Château",
+          "Dombasle-sur-Meurthe"
+        ]
+      },
+      {
+        "situation_id": "261208-002190",
+        "record_id": "261208-002190-5",
+        "department": "54",
+        "road": "N52",
+        "town": "",
+        "coordinates": [
+          5.807147,
+          49.55034
+        ],
+        "details": [
+          "GE_DIRE",
+          "Mont-Saint-Martin"
         ]
       }
     ]
   },
   "unknown_types_inactive": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 23,
-    "ns2:ReroutingManagement": 22,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 20,
+    "ns2:ReroutingManagement": 12,
     "ns2:SpeedManagement": 6,
     "ns2:GeneralNetworkManagement": 3,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 2,
     "ns2:WeatherRelatedRoadConditions": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 201
+    "outside_department": 172
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
