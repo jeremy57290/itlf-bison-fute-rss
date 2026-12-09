@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:09:14.364229+00:00",
+  "generated_at": "2026-12-09T12:42:13.604352+00:00",
   "accepted": 9,
   "management_published_records": {
     "lane": 1,
@@ -7,28 +7,30 @@
   },
   "management_published_situations": 2,
   "rejected_by_reason": {
-    "unrecognized_category": 232,
-    "outside_department": 146,
-    "inactive_or_outside_validity": 37
+    "unrecognized_category": 239,
+    "outside_department": 234,
+    "inactive_or_outside_validity": 28
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 83,
-    "ns2:ReroutingManagement": 47,
-    "ns2:PoorEnvironmentConditions": 43,
-    "ns2:SpeedManagement": 22,
-    "ns2:GeneralNetworkManagement": 18,
-    "ns2:GeneralInstructionOrMessageToRoadUsers": 10,
-    "ns2:WeatherRelatedRoadConditions": 7,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 111,
+    "ns2:ReroutingManagement": 44,
+    "ns2:SpeedManagement": 24,
+    "ns2:GeneralNetworkManagement": 21,
+    "ns2:PoorEnvironmentConditions": 13,
+    "ns2:WeatherRelatedRoadConditions": 12,
+    "ns2:GeneralInstructionOrMessageToRoadUsers": 12,
     "ns2:RoadsideServiceDisruption": 1,
     "ns2:NonWeatherRelatedRoadConditions": 1
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 34,
+    "definedByValidityTimeSpec": 25,
     "suspended": 3
   },
   "unknown_types_in_lorraine": {
     "ns2:PoorEnvironmentConditions": 13,
-    "ns2:RoadOrCarriagewayOrLaneManagement": 3
+    "ns2:RoadOrCarriagewayOrLaneManagement": 3,
+    "ns2:GeneralNetworkManagement": 1,
+    "ns2:WeatherRelatedRoadConditions": 1
   },
   "unknown_types_in_lorraine_examples": {
     "ns2:RoadOrCarriagewayOrLaneManagement": [
@@ -154,18 +156,52 @@
           "Mont-Saint-Martin"
         ]
       }
+    ],
+    "ns2:GeneralNetworkManagement": [
+      {
+        "situation_id": "261209-000876",
+        "record_id": "261209-000876-102",
+        "department": "57",
+        "road": "",
+        "town": "",
+        "coordinates": [
+          6.1186924,
+          49.096943
+        ],
+        "details": [
+          "La mesure est obligatoire",
+          "situé 12 m au nord de Moulins"
+        ]
+      }
+    ],
+    "ns2:WeatherRelatedRoadConditions": [
+      {
+        "situation_id": "261209-001071",
+        "record_id": "261209-001071-1",
+        "department": "88",
+        "road": "N66",
+        "town": "",
+        "coordinates": [
+          6.789415,
+          47.873047
+        ],
+        "details": [
+          "Traitement en cours",
+          "début : situé 713 m à l'est de Saulx, fin : situé 7102 m à l'ouest de Col de Bussang"
+        ]
+      }
     ]
   },
   "unknown_types_inactive": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 20,
-    "ns2:ReroutingManagement": 12,
-    "ns2:SpeedManagement": 6,
-    "ns2:GeneralNetworkManagement": 3,
-    "ns2:GeneralInstructionOrMessageToRoadUsers": 2,
+    "ns2:ReroutingManagement": 17,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 15,
+    "ns2:SpeedManagement": 7,
+    "ns2:GeneralInstructionOrMessageToRoadUsers": 3,
+    "ns2:GeneralNetworkManagement": 2,
     "ns2:WeatherRelatedRoadConditions": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 172
+    "outside_department": 176
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
