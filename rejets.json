@@ -1,36 +1,30 @@
 {
-  "generated_at": "2026-12-09T12:42:13.604352+00:00",
-  "accepted": 9,
+  "generated_at": "2026-12-10T03:41:23.131664+00:00",
+  "accepted": 7,
   "management_published_records": {
     "lane": 1,
     "contraflow": 1
   },
   "management_published_situations": 2,
   "rejected_by_reason": {
-    "unrecognized_category": 239,
-    "outside_department": 234,
-    "inactive_or_outside_validity": 28
+    "unrecognized_category": 185,
+    "outside_department": 169,
+    "inactive_or_outside_validity": 32
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 111,
-    "ns2:ReroutingManagement": 44,
-    "ns2:SpeedManagement": 24,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 81,
+    "ns2:ReroutingManagement": 41,
+    "ns2:SpeedManagement": 23,
     "ns2:GeneralNetworkManagement": 21,
-    "ns2:PoorEnvironmentConditions": 13,
-    "ns2:WeatherRelatedRoadConditions": 12,
-    "ns2:GeneralInstructionOrMessageToRoadUsers": 12,
-    "ns2:RoadsideServiceDisruption": 1,
-    "ns2:NonWeatherRelatedRoadConditions": 1
+    "ns2:GeneralInstructionOrMessageToRoadUsers": 11,
+    "ns2:WeatherRelatedRoadConditions": 7,
+    "ns2:RoadsideServiceDisruption": 1
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 25,
-    "suspended": 3
+    "definedByValidityTimeSpec": 32
   },
   "unknown_types_in_lorraine": {
-    "ns2:PoorEnvironmentConditions": 13,
-    "ns2:RoadOrCarriagewayOrLaneManagement": 3,
-    "ns2:GeneralNetworkManagement": 1,
-    "ns2:WeatherRelatedRoadConditions": 1
+    "ns2:RoadOrCarriagewayOrLaneManagement": 3
   },
   "unknown_types_in_lorraine_examples": {
     "ns2:RoadOrCarriagewayOrLaneManagement": [
@@ -79,129 +73,18 @@
           "début : situé 14478 m à l'ouest de Ligny-en-Barrois ouest, fin : situé 2982 m à l'est de Ancerville"
         ]
       }
-    ],
-    "ns2:PoorEnvironmentConditions": [
-      {
-        "situation_id": "261208-002190",
-        "record_id": "261208-002190-1",
-        "department": "55",
-        "road": "N4",
-        "town": "",
-        "coordinates": [
-          5.7498174,
-          48.679844
-        ],
-        "details": [
-          "début : situé 0 m à l'ouest de Lunéville Château, fin : situé 1936 m à l'est de Pagny-sur-Meuse",
-          "Pagny-sur-Meuse"
-        ]
-      },
-      {
-        "situation_id": "261208-002190",
-        "record_id": "261208-002190-2",
-        "department": "54",
-        "road": "A33",
-        "town": "",
-        "coordinates": [
-          6.374657,
-          48.60492
-        ],
-        "details": [
-          "début : situé 0 m à l'est de Nancy Laxou, fin : situé 9 m à l'ouest de Lunéville Château",
-          "GE_DIRE"
-        ]
-      },
-      {
-        "situation_id": "261208-002190",
-        "record_id": "261208-002190-3",
-        "department": "88",
-        "road": "N59",
-        "town": "",
-        "coordinates": [
-          6.821117,
-          48.403065
-        ],
-        "details": [
-          "début : situé 0 m à l'est de Lunéville, fin : situé 80 m à l'ouest de Raon-l'Étape",
-          "Raon-l'Étape"
-        ]
-      },
-      {
-        "situation_id": "261208-002190",
-        "record_id": "261208-002190-4",
-        "department": "54",
-        "road": "N4",
-        "town": "",
-        "coordinates": [
-          6.374657,
-          48.60492
-        ],
-        "details": [
-          "début : situé 1936 m à l'est de Pagny-sur-Meuse, fin : situé 0 m à l'ouest de Lunéville Château",
-          "Dombasle-sur-Meurthe"
-        ]
-      },
-      {
-        "situation_id": "261208-002190",
-        "record_id": "261208-002190-5",
-        "department": "54",
-        "road": "N52",
-        "town": "",
-        "coordinates": [
-          5.807147,
-          49.55034
-        ],
-        "details": [
-          "GE_DIRE",
-          "Mont-Saint-Martin"
-        ]
-      }
-    ],
-    "ns2:GeneralNetworkManagement": [
-      {
-        "situation_id": "261209-000876",
-        "record_id": "261209-000876-102",
-        "department": "57",
-        "road": "",
-        "town": "",
-        "coordinates": [
-          6.1186924,
-          49.096943
-        ],
-        "details": [
-          "La mesure est obligatoire",
-          "situé 12 m au nord de Moulins"
-        ]
-      }
-    ],
-    "ns2:WeatherRelatedRoadConditions": [
-      {
-        "situation_id": "261209-001071",
-        "record_id": "261209-001071-1",
-        "department": "88",
-        "road": "N66",
-        "town": "",
-        "coordinates": [
-          6.789415,
-          47.873047
-        ],
-        "details": [
-          "Traitement en cours",
-          "début : situé 713 m à l'est de Saulx, fin : situé 7102 m à l'ouest de Col de Bussang"
-        ]
-      }
     ]
   },
   "unknown_types_inactive": {
-    "ns2:ReroutingManagement": 17,
-    "ns2:RoadOrCarriagewayOrLaneManagement": 15,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 17,
+    "ns2:ReroutingManagement": 16,
     "ns2:SpeedManagement": 7,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 3,
-    "ns2:GeneralNetworkManagement": 2,
+    "ns2:GeneralNetworkManagement": 3,
     "ns2:WeatherRelatedRoadConditions": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 176
+    "outside_department": 135
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
