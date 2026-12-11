@@ -1,31 +1,30 @@
 {
-  "generated_at": "2026-12-10T18:56:49.830849+00:00",
-  "accepted": 11,
+  "generated_at": "2026-12-11T09:34:00.479815+00:00",
+  "accepted": 10,
   "management_published_records": {
-    "lane": 1,
-    "contraflow": 1
+    "lane": 1
   },
-  "management_published_situations": 2,
+  "management_published_situations": 1,
   "rejected_by_reason": {
-    "unrecognized_category": 183,
-    "outside_department": 153,
-    "inactive_or_outside_validity": 51
+    "unrecognized_category": 207,
+    "outside_department": 194,
+    "inactive_or_outside_validity": 41
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 84,
-    "ns2:ReroutingManagement": 35,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 102,
+    "ns2:ReroutingManagement": 38,
     "ns2:SpeedManagement": 25,
-    "ns2:GeneralNetworkManagement": 18,
+    "ns2:GeneralNetworkManagement": 15,
+    "ns2:WeatherRelatedRoadConditions": 13,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 13,
-    "ns2:WeatherRelatedRoadConditions": 7,
     "ns2:RoadsideServiceDisruption": 1
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 49,
-    "suspended": 2
+    "definedByValidityTimeSpec": 37,
+    "suspended": 4
   },
   "unknown_types_in_lorraine": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 3
+    "ns2:RoadOrCarriagewayOrLaneManagement": 2
   },
   "unknown_types_in_lorraine_examples": {
     "ns2:RoadOrCarriagewayOrLaneManagement": [
@@ -58,34 +57,18 @@
           "La mesure est obligatoire",
           "situé 187 m au sud de Pont-à-Mousson"
         ]
-      },
-      {
-        "situation_id": "261207-001534",
-        "record_id": "261207-001534-103",
-        "department": "55",
-        "road": "N4",
-        "town": "",
-        "coordinates": [
-          5.0499506,
-          48.64062
-        ],
-        "details": [
-          "La mesure est obligatoire",
-          "début : situé 14478 m à l'ouest de Ligny-en-Barrois ouest, fin : situé 2982 m à l'est de Ancerville"
-        ]
       }
     ]
   },
   "unknown_types_inactive": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 22,
-    "ns2:ReroutingManagement": 17,
-    "ns2:SpeedManagement": 7,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 17,
+    "ns2:ReroutingManagement": 10,
+    "ns2:SpeedManagement": 6,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 3,
-    "ns2:GeneralNetworkManagement": 3,
     "ns2:WeatherRelatedRoadConditions": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 127
+    "outside_department": 168
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
