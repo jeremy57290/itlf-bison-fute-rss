@@ -1,30 +1,29 @@
 {
-  "generated_at": "2026-12-14T10:14:14.026516+00:00",
-  "accepted": 8,
+  "generated_at": "2026-12-15T07:41:47.397177+00:00",
+  "accepted": 7,
   "management_published_records": {
     "lane": 1
   },
   "management_published_situations": 1,
   "rejected_by_reason": {
-    "unrecognized_category": 208,
-    "outside_department": 217,
-    "inactive_or_outside_validity": 45
+    "unrecognized_category": 183,
+    "outside_department": 205,
+    "inactive_or_outside_validity": 39
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 113,
-    "ns2:ReroutingManagement": 30,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 93,
+    "ns2:ReroutingManagement": 26,
     "ns2:SpeedManagement": 24,
     "ns2:GeneralNetworkManagement": 19,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 13,
-    "ns2:WeatherRelatedRoadConditions": 8,
+    "ns2:WeatherRelatedRoadConditions": 7,
     "ns2:RoadsideServiceDisruption": 1
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 43,
-    "suspended": 2
+    "definedByValidityTimeSpec": 34,
+    "suspended": 5
   },
   "unknown_types_in_lorraine": {
-    "ns2:GeneralNetworkManagement": 3,
     "ns2:RoadOrCarriagewayOrLaneManagement": 2
   },
   "unknown_types_in_lorraine_examples": {
@@ -59,65 +58,18 @@
           "début : situé 1679 m à l'ouest de Rosières-au-Salines, fin : situé 3286 m à l'est de Saint-Nicolas-de-Port"
         ]
       }
-    ],
-    "ns2:GeneralNetworkManagement": [
-      {
-        "situation_id": "261214-000747",
-        "record_id": "261214-000747-102",
-        "department": "57",
-        "road": "",
-        "town": "",
-        "coordinates": [
-          6.1194763,
-          49.09719
-        ],
-        "details": [
-          "La mesure est obligatoire",
-          "situé 76 m au nord de Moulins"
-        ]
-      },
-      {
-        "situation_id": "261214-000747",
-        "record_id": "261214-000747-103",
-        "department": "57",
-        "road": "",
-        "town": "",
-        "coordinates": [
-          6.1259217,
-          49.099
-        ],
-        "details": [
-          "La mesure est obligatoire",
-          "situé 622 m au nord de Moulins"
-        ]
-      },
-      {
-        "situation_id": "261214-000747",
-        "record_id": "261214-000747-104",
-        "department": "57",
-        "road": "",
-        "town": "",
-        "coordinates": [
-          6.1186924,
-          49.096943
-        ],
-        "details": [
-          "La mesure est obligatoire",
-          "situé 12 m au nord de Moulins"
-        ]
-      }
     ]
   },
   "unknown_types_inactive": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 20,
-    "ns2:ReroutingManagement": 8,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 22,
+    "ns2:ReroutingManagement": 9,
     "ns2:SpeedManagement": 6,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 3,
     "ns2:WeatherRelatedRoadConditions": 1,
     "ns2:GeneralNetworkManagement": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 164
+    "outside_department": 139
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
