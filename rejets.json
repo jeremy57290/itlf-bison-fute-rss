@@ -1,28 +1,27 @@
 {
-  "generated_at": "2026-12-17T15:24:48.448452+00:00",
-  "accepted": 3,
+  "generated_at": "2026-12-17T19:50:49.663280+00:00",
+  "accepted": 2,
   "management_published_records": {
     "lane": 1
   },
   "management_published_situations": 1,
   "rejected_by_reason": {
-    "unrecognized_category": 185,
-    "outside_department": 185,
-    "inactive_or_outside_validity": 33
+    "unrecognized_category": 150,
+    "outside_department": 98,
+    "inactive_or_outside_validity": 41
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 93,
-    "ns2:SpeedManagement": 26,
-    "ns2:ReroutingManagement": 22,
-    "ns2:GeneralNetworkManagement": 19,
-    "ns2:GeneralInstructionOrMessageToRoadUsers": 13,
-    "ns2:WeatherRelatedRoadConditions": 7,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 72,
+    "ns2:SpeedManagement": 22,
+    "ns2:ReroutingManagement": 19,
+    "ns2:GeneralNetworkManagement": 16,
+    "ns2:GeneralInstructionOrMessageToRoadUsers": 9,
+    "ns2:WeatherRelatedRoadConditions": 8,
     "ns2:RoadsideServiceDisruption": 2,
-    "ns2:DisturbanceActivity": 2,
-    "ns2:NonWeatherRelatedRoadConditions": 1
+    "ns2:NonWeatherRelatedRoadConditions": 2
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 24,
+    "definedByValidityTimeSpec": 32,
     "suspended": 9
   },
   "unknown_types_in_lorraine": {
@@ -63,15 +62,16 @@
     ]
   },
   "unknown_types_inactive": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 16,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 20,
     "ns2:SpeedManagement": 6,
     "ns2:ReroutingManagement": 5,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 3,
-    "ns2:GeneralNetworkManagement": 2,
-    "ns2:WeatherRelatedRoadConditions": 1
+    "ns2:WeatherRelatedRoadConditions": 1,
+    "ns2:GeneralNetworkManagement": 1,
+    "ns2:NonWeatherRelatedRoadConditions": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 150
+    "outside_department": 111
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
