@@ -1,31 +1,29 @@
 {
-  "generated_at": "2026-12-19T13:33:38.909127+00:00",
-  "accepted": 5,
+  "generated_at": "2026-12-19T17:50:20.952148+00:00",
+  "accepted": 3,
   "management_published_records": {
     "lane": 1
   },
   "management_published_situations": 1,
   "rejected_by_reason": {
-    "unrecognized_category": 131,
-    "outside_department": 104,
-    "inactive_or_outside_validity": 33
+    "unrecognized_category": 134,
+    "outside_department": 100,
+    "inactive_or_outside_validity": 32
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 56,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 57,
     "ns2:SpeedManagement": 23,
-    "ns2:ReroutingManagement": 18,
-    "ns2:GeneralNetworkManagement": 14,
-    "ns2:WeatherRelatedRoadConditions": 9,
+    "ns2:ReroutingManagement": 20,
+    "ns2:GeneralNetworkManagement": 13,
+    "ns2:WeatherRelatedRoadConditions": 11,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 9,
-    "ns2:RoadsideServiceDisruption": 1,
-    "ns2:NonWeatherRelatedRoadConditions": 1
+    "ns2:RoadsideServiceDisruption": 1
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 33
+    "definedByValidityTimeSpec": 32
   },
   "unknown_types_in_lorraine": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 2,
-    "ns2:GeneralNetworkManagement": 1
+    "ns2:RoadOrCarriagewayOrLaneManagement": 2
   },
   "unknown_types_in_lorraine_examples": {
     "ns2:RoadOrCarriagewayOrLaneManagement": [
@@ -59,34 +57,18 @@
           "début : situé 1679 m à l'ouest de Rosières-au-Salines, fin : situé 3286 m à l'est de Saint-Nicolas-de-Port"
         ]
       }
-    ],
-    "ns2:GeneralNetworkManagement": [
-      {
-        "situation_id": "261219-001338",
-        "record_id": "261219-001338-102",
-        "department": "57",
-        "road": "",
-        "town": "",
-        "coordinates": [
-          6.1140747,
-          49.036938
-        ],
-        "details": [
-          "Suite accident La mesure est obligatoire",
-          "situé 4971 m au sud de Jouy"
-        ]
-      }
     ]
   },
   "unknown_types_inactive": {
     "ns2:RoadOrCarriagewayOrLaneManagement": 10,
-    "ns2:SpeedManagement": 6,
-    "ns2:ReroutingManagement": 5,
-    "ns2:GeneralInstructionOrMessageToRoadUsers": 3,
-    "ns2:WeatherRelatedRoadConditions": 1
+    "ns2:SpeedManagement": 8,
+    "ns2:ReroutingManagement": 6,
+    "ns2:GeneralInstructionOrMessageToRoadUsers": 4,
+    "ns2:WeatherRelatedRoadConditions": 1,
+    "ns2:GeneralNetworkManagement": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 103
+    "outside_department": 102
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
