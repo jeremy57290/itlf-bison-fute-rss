@@ -1,31 +1,30 @@
 {
-  "generated_at": "2026-12-21T06:26:36.101728+00:00",
-  "accepted": 3,
-  "management_published_records": {
-    "lane": 1
-  },
-  "management_published_situations": 1,
+  "generated_at": "2026-12-21T15:56:02.626524+00:00",
+  "accepted": 8,
+  "management_published_records": {},
+  "management_published_situations": 0,
   "rejected_by_reason": {
-    "unrecognized_category": 167,
-    "outside_department": 87,
-    "inactive_or_outside_validity": 36
+    "unrecognized_category": 156,
+    "outside_department": 134,
+    "inactive_or_outside_validity": 33
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 70,
-    "ns2:SpeedManagement": 23,
-    "ns2:WeatherRelatedRoadConditions": 22,
-    "ns2:ReroutingManagement": 17,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 68,
+    "ns2:SpeedManagement": 24,
+    "ns2:ReroutingManagement": 19,
+    "ns2:WeatherRelatedRoadConditions": 15,
     "ns2:GeneralNetworkManagement": 15,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 9,
-    "ns2:WinterDrivingManagement": 9,
+    "ns2:WinterDrivingManagement": 4,
     "ns2:RoadsideServiceDisruption": 1,
     "ns2:NonWeatherRelatedRoadConditions": 1
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 36
+    "definedByValidityTimeSpec": 32,
+    "suspended": 1
   },
   "unknown_types_in_lorraine": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 2
+    "ns2:RoadOrCarriagewayOrLaneManagement": 1
   },
   "unknown_types_in_lorraine_examples": {
     "ns2:RoadOrCarriagewayOrLaneManagement": [
@@ -43,34 +42,19 @@
           "La mesure est obligatoire",
           "situé 187 m au sud de Pont-à-Mousson"
         ]
-      },
-      {
-        "situation_id": "261013-000532",
-        "record_id": "261013-000532-1",
-        "department": "54",
-        "road": "A33",
-        "town": "",
-        "coordinates": [
-          6.318854,
-          48.617054
-        ],
-        "details": [
-          "La mesure est obligatoire",
-          "début : situé 1679 m à l'ouest de Rosières-au-Salines, fin : situé 3286 m à l'est de Saint-Nicolas-de-Port"
-        ]
       }
     ]
   },
   "unknown_types_inactive": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 11,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 14,
     "ns2:SpeedManagement": 8,
+    "ns2:ReroutingManagement": 5,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 4,
-    "ns2:ReroutingManagement": 4,
     "ns2:WeatherRelatedRoadConditions": 1,
     "ns2:GeneralNetworkManagement": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 136
+    "outside_department": 122
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
