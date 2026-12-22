@@ -1,31 +1,29 @@
 {
-  "generated_at": "2026-12-22T10:42:49.756803+00:00",
-  "accepted": 6,
-  "management_published_records": {
-    "lane": 1
-  },
-  "management_published_situations": 1,
+  "generated_at": "2026-12-22T17:41:38.654833+00:00",
+  "accepted": 3,
+  "management_published_records": {},
+  "management_published_situations": 0,
   "rejected_by_reason": {
-    "unrecognized_category": 187,
-    "outside_department": 134,
-    "inactive_or_outside_validity": 25
+    "unrecognized_category": 174,
+    "outside_department": 153,
+    "inactive_or_outside_validity": 27
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 82,
-    "ns2:WeatherRelatedRoadConditions": 24,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 69,
     "ns2:SpeedManagement": 24,
-    "ns2:ReroutingManagement": 21,
-    "ns2:GeneralNetworkManagement": 14,
+    "ns2:WeatherRelatedRoadConditions": 23,
+    "ns2:ReroutingManagement": 23,
+    "ns2:GeneralNetworkManagement": 16,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 9,
     "ns2:WinterDrivingManagement": 9,
-    "ns2:NonWeatherRelatedRoadConditions": 3,
     "ns2:RoadsideServiceDisruption": 1
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 25
+    "definedByValidityTimeSpec": 25,
+    "suspended": 2
   },
   "unknown_types_in_lorraine": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 2
+    "ns2:RoadOrCarriagewayOrLaneManagement": 1
   },
   "unknown_types_in_lorraine_examples": {
     "ns2:RoadOrCarriagewayOrLaneManagement": [
@@ -43,34 +41,19 @@
           "La mesure est obligatoire",
           "situé 187 m au sud de Pont-à-Mousson"
         ]
-      },
-      {
-        "situation_id": "261222-000910",
-        "record_id": "261222-000910-102",
-        "department": "57",
-        "road": "A30",
-        "town": "",
-        "coordinates": [
-          6.074236,
-          49.31987
-        ],
-        "details": [
-          "La mesure est obligatoire",
-          "situé 2331 m à l'est de Knutange"
-        ]
       }
     ]
   },
   "unknown_types_inactive": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 9,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 11,
+    "ns2:ReroutingManagement": 9,
     "ns2:SpeedManagement": 8,
-    "ns2:ReroutingManagement": 6,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 4,
-    "ns2:WeatherRelatedRoadConditions": 1,
-    "ns2:GeneralNetworkManagement": 1
+    "ns2:GeneralNetworkManagement": 2,
+    "ns2:WeatherRelatedRoadConditions": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 156
+    "outside_department": 138
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
