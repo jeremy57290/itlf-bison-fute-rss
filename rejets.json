@@ -1,21 +1,23 @@
 {
-  "generated_at": "2026-12-22T17:41:38.654833+00:00",
-  "accepted": 3,
-  "management_published_records": {},
-  "management_published_situations": 0,
+  "generated_at": "2026-12-22T22:27:40.398342+00:00",
+  "accepted": 1,
+  "management_published_records": {
+    "lane": 3
+  },
+  "management_published_situations": 1,
   "rejected_by_reason": {
-    "unrecognized_category": 174,
-    "outside_department": 153,
+    "unrecognized_category": 179,
+    "outside_department": 72,
     "inactive_or_outside_validity": 27
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 69,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 73,
+    "ns2:WeatherRelatedRoadConditions": 25,
     "ns2:SpeedManagement": 24,
-    "ns2:WeatherRelatedRoadConditions": 23,
     "ns2:ReroutingManagement": 23,
-    "ns2:GeneralNetworkManagement": 16,
+    "ns2:GeneralNetworkManagement": 14,
+    "ns2:WinterDrivingManagement": 10,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 9,
-    "ns2:WinterDrivingManagement": 9,
     "ns2:RoadsideServiceDisruption": 1
   },
   "inactive_statuses": {
@@ -23,7 +25,7 @@
     "suspended": 2
   },
   "unknown_types_in_lorraine": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 1
+    "ns2:RoadOrCarriagewayOrLaneManagement": 6
   },
   "unknown_types_in_lorraine_examples": {
     "ns2:RoadOrCarriagewayOrLaneManagement": [
@@ -41,19 +43,79 @@
           "La mesure est obligatoire",
           "situé 187 m au sud de Pont-à-Mousson"
         ]
+      },
+      {
+        "situation_id": "261222-002230",
+        "record_id": "261222-002230-105",
+        "department": "88",
+        "road": "N59",
+        "town": "",
+        "coordinates": [
+          6.932543,
+          48.28594
+        ],
+        "details": [
+          "Neutralisation de la voie de gauche toute la nuit, en attente de la réparation d'urgence de la GBA. La mesure est obligatoire",
+          "début : situé 24 m à l'est de Saint-Dié, fin : situé 4478 m à l'ouest de Saint-Dié"
+        ]
+      },
+      {
+        "situation_id": "261222-002230",
+        "record_id": "261222-002230-106",
+        "department": "88",
+        "road": "N59",
+        "town": "",
+        "coordinates": [
+          6.932678,
+          48.28591
+        ],
+        "details": [
+          "Neutralisation de la voie de gauche toute la nuit, en attente de la réparation d'urgence de la GBA. La mesure est obligatoire",
+          "début : situé 4170 m à l'ouest de Saint-Dié, fin : situé 717 m à l'est de Saint-Dié"
+        ]
+      },
+      {
+        "situation_id": "261222-002230",
+        "record_id": "261222-002230-107",
+        "department": "88",
+        "road": "N59",
+        "town": "",
+        "coordinates": [
+          6.930772,
+          48.293774
+        ],
+        "details": [
+          "Coupure RN 59 (88) sens Nancy => St dié. Sortie obligatoire => Saint-Dié Centre vers RD420. La mesure est obligatoire",
+          "situé 168 m à l'ouest de Saint-Dié"
+        ]
+      },
+      {
+        "situation_id": "261222-002230",
+        "record_id": "261222-002230-108",
+        "department": "88",
+        "road": "N59",
+        "town": "",
+        "coordinates": [
+          6.96213,
+          48.262295
+        ],
+        "details": [
+          "Coupure RN 59 (88) sens ST Dié =>nancy Sortie obligatoire => Sainte Marguerite vers RD415. La mesure est obligatoire",
+          "situé 5124 m à l'est de Saint-Dié"
+        ]
       }
     ]
   },
   "unknown_types_inactive": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 11,
-    "ns2:ReroutingManagement": 9,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 10,
     "ns2:SpeedManagement": 8,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 4,
-    "ns2:GeneralNetworkManagement": 2,
-    "ns2:WeatherRelatedRoadConditions": 1
+    "ns2:ReroutingManagement": 4,
+    "ns2:WeatherRelatedRoadConditions": 1,
+    "ns2:GeneralNetworkManagement": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 138
+    "outside_department": 145
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
