@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-22T22:27:40.398342+00:00",
+  "generated_at": "2026-12-23T02:43:45.031456+00:00",
   "accepted": 1,
   "management_published_records": {
     "lane": 3
   },
   "management_published_situations": 1,
   "rejected_by_reason": {
-    "unrecognized_category": 179,
-    "outside_department": 72,
-    "inactive_or_outside_validity": 27
+    "unrecognized_category": 170,
+    "outside_department": 65,
+    "inactive_or_outside_validity": 25
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 73,
-    "ns2:WeatherRelatedRoadConditions": 25,
-    "ns2:SpeedManagement": 24,
-    "ns2:ReroutingManagement": 23,
-    "ns2:GeneralNetworkManagement": 14,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 68,
+    "ns2:WeatherRelatedRoadConditions": 26,
+    "ns2:SpeedManagement": 25,
+    "ns2:ReroutingManagement": 18,
+    "ns2:GeneralNetworkManagement": 13,
     "ns2:WinterDrivingManagement": 10,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 9,
     "ns2:RoadsideServiceDisruption": 1
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 25,
+    "definedByValidityTimeSpec": 23,
     "suspended": 2
   },
   "unknown_types_in_lorraine": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 6
+    "ns2:RoadOrCarriagewayOrLaneManagement": 4
   },
   "unknown_types_in_lorraine_examples": {
     "ns2:RoadOrCarriagewayOrLaneManagement": [
@@ -51,12 +51,12 @@
         "road": "N59",
         "town": "",
         "coordinates": [
-          6.932543,
-          48.28594
+          6.9339166,
+          48.284416
         ],
         "details": [
-          "Neutralisation de la voie de gauche toute la nuit, en attente de la réparation d'urgence de la GBA. La mesure est obligatoire",
-          "début : situé 24 m à l'est de Saint-Dié, fin : situé 4478 m à l'ouest de Saint-Dié"
+          "Neutralisation de la voie de gauche en attente de la réparation d'urgence de la GBA => nouvel ordre La mesure est obligatoire",
+          "début : situé 4020 m à l'est de La Voivre, fin : situé 4278 m à l'ouest de Saint-Dié"
         ]
       },
       {
@@ -66,42 +66,27 @@
         "road": "N59",
         "town": "",
         "coordinates": [
-          6.932678,
-          48.28591
+          6.9322786,
+          48.286774
         ],
         "details": [
-          "Neutralisation de la voie de gauche toute la nuit, en attente de la réparation d'urgence de la GBA. La mesure est obligatoire",
-          "début : situé 4170 m à l'ouest de Saint-Dié, fin : situé 717 m à l'est de Saint-Dié"
+          "Neutralisation de la voie de gauche en attente de la réparation d'urgence de la GBA => nouvel ordre La mesure est obligatoire",
+          "début : situé 2462 m à l'ouest de Remomeix, fin : situé 618 m à l'est de Saint-Dié"
         ]
       },
       {
         "situation_id": "261222-002230",
-        "record_id": "261222-002230-107",
+        "record_id": "261222-002230-102",
         "department": "88",
         "road": "N59",
         "town": "",
         "coordinates": [
-          6.930772,
-          48.293774
+          6.932543,
+          48.28594
         ],
         "details": [
-          "Coupure RN 59 (88) sens Nancy => St dié. Sortie obligatoire => Saint-Dié Centre vers RD420. La mesure est obligatoire",
-          "situé 168 m à l'ouest de Saint-Dié"
-        ]
-      },
-      {
-        "situation_id": "261222-002230",
-        "record_id": "261222-002230-108",
-        "department": "88",
-        "road": "N59",
-        "town": "",
-        "coordinates": [
-          6.96213,
-          48.262295
-        ],
-        "details": [
-          "Coupure RN 59 (88) sens ST Dié =>nancy Sortie obligatoire => Sainte Marguerite vers RD415. La mesure est obligatoire",
-          "situé 5124 m à l'est de Saint-Dié"
+          "Coupure RN59 au PK 17+700 dans le sens Nancy => St Dié- dés -Vosges. Sortie obligatoire => St Dié centre. La mesure est obligatoire",
+          "situé 4478 m à l'ouest de Saint-Dié"
         ]
       }
     ]
@@ -115,7 +100,7 @@
     "ns2:GeneralNetworkManagement": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 145
+    "outside_department": 138
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
