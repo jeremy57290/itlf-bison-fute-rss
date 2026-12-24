@@ -1,26 +1,27 @@
 {
-  "generated_at": "2026-12-24T07:53:19.097307+00:00",
+  "generated_at": "2026-12-24T15:10:56.354219+00:00",
   "accepted": 1,
   "management_published_records": {
     "lane": 2
   },
   "management_published_situations": 1,
   "rejected_by_reason": {
-    "unrecognized_category": 138,
-    "outside_department": 66,
-    "inactive_or_outside_validity": 22
+    "unrecognized_category": 149,
+    "outside_department": 89,
+    "inactive_or_outside_validity": 32
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 55,
-    "ns2:SpeedManagement": 27,
-    "ns2:ReroutingManagement": 19,
-    "ns2:WeatherRelatedRoadConditions": 16,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 66,
+    "ns2:ReroutingManagement": 28,
+    "ns2:SpeedManagement": 26,
     "ns2:GeneralNetworkManagement": 11,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 9,
-    "ns2:RoadsideServiceDisruption": 1
+    "ns2:WeatherRelatedRoadConditions": 7,
+    "ns2:RoadsideServiceDisruption": 1,
+    "ns2:NonWeatherRelatedRoadConditions": 1
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 22
+    "definedByValidityTimeSpec": 32
   },
   "unknown_types_in_lorraine": {
     "ns2:RoadOrCarriagewayOrLaneManagement": 3
@@ -69,21 +70,21 @@
         ],
         "details": [
           "La mesure est obligatoire",
-          "début : situé 2462 m à l'ouest de Remomeix, fin : situé 618 m à l'est de Saint-Dié"
+          "début : situé 3355 m à l'ouest de Saint-Dié, fin : situé 618 m à l'est de Saint-Dié"
         ]
       }
     ]
   },
   "unknown_types_inactive": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 10,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 21,
+    "ns2:ReroutingManagement": 14,
     "ns2:SpeedManagement": 8,
-    "ns2:ReroutingManagement": 5,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 4,
     "ns2:WeatherRelatedRoadConditions": 1,
     "ns2:GeneralNetworkManagement": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 106
+    "outside_department": 97
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
