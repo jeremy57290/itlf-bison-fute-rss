@@ -1,16 +1,15 @@
 {
-  "generated_at": "2026-12-27T20:58:54.489365+00:00",
+  "generated_at": "2026-12-28T00:43:58.182555+00:00",
   "counts": {
     "accident": {
-      "total_in_source": 12,
+      "total_in_source": 2,
       "inactive_or_outside_validity": 1,
-      "outside_lorraine_or_unlocated": 11
+      "active_in_lorraine": 1
     },
     "obstacle": {
-      "total_in_source": 36,
-      "outside_lorraine_or_unlocated": 29,
-      "inactive_or_outside_validity": 5,
-      "active_in_lorraine": 2
+      "total_in_source": 27,
+      "outside_lorraine_or_unlocated": 22,
+      "inactive_or_outside_validity": 5
     }
   },
   "records": {
@@ -45,101 +44,21 @@
         ]
       },
       {
-        "situation_id": "261227-001784",
-        "record_id": "261227-001784-1",
+        "situation_id": "261228-000007",
+        "record_id": "261228-000007-1",
         "record_type": "ns2:Accident",
         "category": "accident",
         "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
+        "in_lorraine": true,
+        "exclusion_reason": null,
         "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "accidentType",
-            "value": "accident"
-          }
+        "department": "88",
+        "road": "",
+        "town": "Raon-l'Étape",
+        "coordinates": [
+          6.8218703,
+          48.402782
         ],
-        "details": [
-          "Sur 0 m",
-          "situé 4192 m au sud de Carrefour de la Ville Dieu",
-          "Coignières"
-        ]
-      },
-      {
-        "situation_id": "261227-001523",
-        "record_id": "261227-001523-1",
-        "record_type": "ns2:Accident",
-        "category": "accident",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "accidentType",
-            "value": "accident"
-          }
-        ],
-        "details": [
-          "Demande de fermeture de route de la part des Sapeurs Pompiers, suite à la chute d'un piéton dans un ravin.",
-          "Saint-Pierre-d'Albigny",
-          "D911"
-        ]
-      },
-      {
-        "situation_id": "261227-002112",
-        "record_id": "261227-002112-1",
-        "record_type": "ns2:Accident",
-        "category": "accident",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "accidentType",
-            "value": "accident"
-          }
-        ],
-        "details": [
-          "CORG 71 (Saône-et-Loire)",
-          "Uniquement de nuit",
-          "situé 11180 m au sud de Génelard"
-        ]
-      },
-      {
-        "situation_id": "261227-001729",
-        "record_id": "261227-001729-1",
-        "record_type": "ns2:Accident",
-        "category": "accident",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
         "subtypes": [
           {
             "field": "numberOfLanesRestricted",
@@ -155,224 +74,9 @@
           }
         ],
         "details": [
-          "Accident dans le tunnel du Siaix, sens Moutiers => Aime. Tunnel fermé dans les 2 sens de circulation.",
-          "situé 95 m à l'ouest de Centron Sud",
-          "Montgirod"
-        ]
-      },
-      {
-        "situation_id": "261227-001937",
-        "record_id": "261227-001937-1",
-        "record_type": "ns2:Accident",
-        "category": "accident",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "originalNumberOfLanes",
-            "value": "1"
-          },
-          {
-            "field": "accidentType",
-            "value": "accident"
-          }
-        ],
-        "details": [
-          "situé 11801 m au sud de Larnod",
-          "Lavans-Quingey",
-          "N83"
-        ]
-      },
-      {
-        "situation_id": "261227-002182",
-        "record_id": "261227-002182-1",
-        "record_type": "ns2:Accident",
-        "category": "accident",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "3"
-          },
-          {
-            "field": "accidentType",
-            "value": "accident"
-          }
-        ],
-        "details": [
-          "situé 694 m à l'est de Bordeaux - Lac",
+          "situé 5953 m à l'est de Baccarat Bertrichamps",
           "sur bretelle de sortie",
-          "Bordeaux"
-        ]
-      },
-      {
-        "situation_id": "261227-002189",
-        "record_id": "261227-002189-1",
-        "record_type": "ns2:Accident",
-        "category": "accident",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "accidentType",
-            "value": "accident"
-          }
-        ],
-        "details": [
-          "Sur 0 m",
-          "situé 3368 m au sud de Villeparisis - Villevaudé",
-          "Le Pin"
-        ]
-      },
-      {
-        "situation_id": "261227-002197",
-        "record_id": "261227-002197-1",
-        "record_type": "ns2:Accident",
-        "category": "accident",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "accidentType",
-            "value": "accident"
-          }
-        ],
-        "details": [
-          "situé 5435 m à l'est de Pontorson",
-          "Servon",
-          "N175"
-        ]
-      },
-      {
-        "situation_id": "261227-002179",
-        "record_id": "261227-002179-1",
-        "record_type": "ns2:Accident",
-        "category": "accident",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "accidentType",
-            "value": "accident"
-          }
-        ],
-        "details": [
-          "situé 78 m au sud de La Vienne",
-          "Panazol",
-          "A20"
-        ]
-      },
-      {
-        "situation_id": "261227-002208",
-        "record_id": "261227-002208-1",
-        "record_type": "ns2:Accident",
-        "category": "accident",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "accidentType",
-            "value": "accident"
-          }
-        ],
-        "details": [
-          "situé 399 m au nord de La Colombe",
-          "La Colombe",
-          "A84"
-        ]
-      },
-      {
-        "situation_id": "261227-002213",
-        "record_id": "261227-002213-1",
-        "record_type": "ns2:Accident",
-        "category": "accident",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "accidentType",
-            "value": "accident"
-          }
-        ],
-        "details": [
-          "Sur 0 m",
-          "situé 4281 m au sud de Le Perray-en-Yvelines Nord",
-          "Le Perray-en-Yvelines"
+          "Raon-l'Étape"
         ]
       }
     ],
@@ -842,193 +546,8 @@
         ]
       },
       {
-        "situation_id": "261227-001281",
-        "record_id": "261227-001281-103",
-        "record_type": "ns2:VehicleObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
-          }
-        ],
-        "details": [
-          "situé 3745 m au nord de Échangeur des Couleurs",
-          "AURA_DIRCE/District Valence (AURA)/CEI Alixan (AURA)",
-          "Bourg-lès-Valence"
-        ]
-      },
-      {
-        "situation_id": "261227-001281",
-        "record_id": "261227-001281-1",
-        "record_type": "ns2:GeneralObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "obstructionType",
-            "value": "obstructionOnTheRoad"
-          }
-        ],
-        "details": [
-          "situé 3745 m au nord de Échangeur des Couleurs",
-          "AURA_DIRCE/District Valence (AURA)/CEI Alixan (AURA)",
-          "sur bretelle de sortie"
-        ]
-      },
-      {
-        "situation_id": "261227-001281",
-        "record_id": "261227-001281-102",
-        "record_type": "ns2:GeneralObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "1"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "obstructionType",
-            "value": "obstructionOnTheRoad"
-          }
-        ],
-        "details": [
-          "situé 3745 m au nord de Échangeur des Couleurs",
-          "AURA_DIRCE/District Valence (AURA)/CEI Alixan (AURA)",
-          "Bourg-lès-Valence"
-        ]
-      },
-      {
-        "situation_id": "261227-001558",
-        "record_id": "261227-001558-103",
-        "record_type": "ns2:GeneralObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "obstructionType",
-            "value": "obstructionOnTheRoad"
-          }
-        ],
-        "details": [
-          "situé 393 m à l'ouest de La Fosse-aux-Loups",
-          "DIR Ouest/District de Saint-Brieuc/CEI de Tramain",
-          "Dolo"
-        ]
-      },
-      {
-        "situation_id": "261227-001558",
-        "record_id": "261227-001558-1",
-        "record_type": "ns2:VehicleObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
-          }
-        ],
-        "details": [
-          "situé 393 m à l'ouest de La Fosse-aux-Loups",
-          "DIR Ouest/District de Saint-Brieuc/CEI de Tramain",
-          "Dolo"
-        ]
-      },
-      {
-        "situation_id": "261227-001888",
-        "record_id": "261227-001888-102",
+        "situation_id": "261227-002278",
+        "record_id": "261227-002278-102",
         "record_type": "ns2:VehicleObstruction",
         "category": "obstacle",
         "active": true,
@@ -1058,324 +577,15 @@
           }
         ],
         "details": [
-          "situé 1376 m au nord de Solaize",
-          "DIR Centre-Est/District Lyon/CEI Pierre-Bénite",
-          "Solaize"
-        ]
-      },
-      {
-        "situation_id": "261227-001888",
-        "record_id": "261227-001888-1",
-        "record_type": "ns2:GeneralObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "3"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "obstructionType",
-            "value": "obstructionOnTheRoad"
-          }
-        ],
-        "details": [
-          "situé 1376 m au nord de Solaize",
-          "DIR Centre-Est/District Lyon/CEI Pierre-Bénite",
-          "Solaize"
-        ]
-      },
-      {
-        "situation_id": "261227-001938",
-        "record_id": "261227-001938-1",
-        "record_type": "ns2:VehicleObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
-          }
-        ],
-        "details": [
-          "situé 2264 m au nord de Saint-Poncy",
-          "DIR Massif-Central/District Nord/CEI Massiac",
-          "Saint-Poncy"
-        ]
-      },
-      {
-        "situation_id": "261227-002145",
-        "record_id": "261227-002145-1",
-        "record_type": "ns2:VehicleObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "vehicleObstructionType",
-            "value": "vehicleOnFire"
-          }
-        ],
-        "details": [
-          "Sur 0 m",
-          "situé 1993 m au sud de Villeparisis - Villevaudé",
-          "DIR Île-de-France"
-        ]
-      },
-      {
-        "situation_id": "261227-002183",
-        "record_id": "261227-002183-102",
-        "record_type": "ns2:GeneralObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "obstructionType",
-            "value": "obstructionOnTheRoad"
-          }
-        ],
-        "details": [
-          "situé 1122 m à l'ouest de Dreux",
-          "DIR Nord-Ouest/District Normandie-Centre/CEI Dreux",
-          "Dreux"
-        ]
-      },
-      {
-        "situation_id": "261227-002183",
-        "record_id": "261227-002183-1",
-        "record_type": "ns2:VehicleObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
-          }
-        ],
-        "details": [
-          "situé 1122 m à l'ouest de Dreux",
-          "DIR Nord-Ouest/District Normandie-Centre/CEI Dreux",
-          "Dreux"
-        ]
-      },
-      {
-        "situation_id": "261227-002194",
-        "record_id": "261227-002194-1",
-        "record_type": "ns2:VehicleObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
-          }
-        ],
-        "details": [
-          "situé 3416 m à l'ouest de Cazères",
-          "DIR Sud-Ouest/District Centre (Toulouse)/CEI Carbonne",
-          "Mondavezan"
-        ]
-      },
-      {
-        "situation_id": "261227-002196",
-        "record_id": "261227-002196-1",
-        "record_type": "ns2:VehicleObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
-          }
-        ],
-        "details": [
-          "Sur 0 m",
-          "situé 363 m au nord de Bièvres - Igny",
-          "DIR Île-de-France"
-        ]
-      },
-      {
-        "situation_id": "261227-002198",
-        "record_id": "261227-002198-1",
-        "record_type": "ns2:VehicleObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "originalNumberOfLanes",
-            "value": "3"
-          },
-          {
-            "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
-          }
-        ],
-        "details": [
-          "Sur 300 m",
-          "situé 155 m au sud de A12 / A13",
-          "DIR Île-de-France"
-        ]
-      },
-      {
-        "situation_id": "261227-002205",
-        "record_id": "261227-002205-1",
-        "record_type": "ns2:VehicleObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "3"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
-          }
-        ],
-        "details": [
-          "situé 2652 m à l'ouest de Saint-Priest-en-Jarez - La Doa",
+          "situé 2435 m à l'est de Saint-Chamond",
           "DIR Centre-Est/District Saint-Étienne/CEI Varizelle",
-          "sur bretelle de sortie"
+          "Saint-Chamond"
         ]
       },
       {
-        "situation_id": "261227-002206",
-        "record_id": "261227-002206-1",
-        "record_type": "ns2:AnimalPresenceObstruction",
+        "situation_id": "261227-002278",
+        "record_id": "261227-002278-1",
+        "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
         "active": true,
         "in_lorraine": false,
@@ -1392,22 +602,55 @@
           },
           {
             "field": "originalNumberOfLanes",
-            "value": "2"
+            "value": "3"
           },
           {
             "field": "mobilityType",
             "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
           }
         ],
         "details": [
-          "situé 8666 m à l'ouest de Landévant",
-          "DIR Ouest/District de Vannes/CEI de Lorient",
-          "Kervignac"
+          "situé 2435 m à l'est de Saint-Chamond",
+          "DIR Centre-Est/District Saint-Étienne/CEI Varizelle",
+          "Saint-Chamond"
         ]
       },
       {
-        "situation_id": "261227-002178",
-        "record_id": "261227-002178-1",
+        "situation_id": "261228-000024",
+        "record_id": "261228-000024-1",
+        "record_type": "ns2:VehicleObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "originalNumberOfLanes",
+            "value": "3"
+          },
+          {
+            "field": "vehicleObstructionType",
+            "value": "brokenDownVehicle"
+          }
+        ],
+        "details": [
+          "Sur 0 m",
+          "situé 837 m à l'ouest de Choisy-le-Roi",
+          "DIR Île-de-France"
+        ]
+      },
+      {
+        "situation_id": "261228-000027",
+        "record_id": "261228-000027-1",
         "record_type": "ns2:VehicleObstruction",
         "category": "obstacle",
         "active": true,
@@ -1425,6 +668,72 @@
           },
           {
             "field": "originalNumberOfLanes",
+            "value": "3"
+          },
+          {
+            "field": "vehicleObstructionType",
+            "value": "brokenDownVehicle"
+          }
+        ],
+        "details": [
+          "DIR Méditerranée/District Urbain/CAM",
+          "Marseille",
+          "A507"
+        ]
+      },
+      {
+        "situation_id": "261228-000034",
+        "record_id": "261228-000034-1",
+        "record_type": "ns2:AnimalPresenceObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          }
+        ],
+        "details": [
+          "situé 846 m à l'ouest de Prad-Pip",
+          "DIR Ouest/District de Brest/CEI de Brest",
+          "Guipavas"
+        ]
+      },
+      {
+        "situation_id": "261228-000030",
+        "record_id": "261228-000030-1",
+        "record_type": "ns2:VehicleObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
             "value": "2"
           },
           {
@@ -1433,79 +742,32 @@
           },
           {
             "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
+            "value": "vehicleStuck"
           }
         ],
         "details": [
-          "situé 4103 m à l'est de Saint-Rémy-sur-Âvre",
-          "DIR Nord-Ouest/District Normandie-Centre/CEI Dreux",
-          "Louvilliers-en-Drouais"
+          "situé 2067 m à l'ouest de Saint-Thurial - Monterfil",
+          "DIR Ouest/District de Rennes/CEI de Pleumeleuc",
+          "Treffendel"
         ]
       },
       {
-        "situation_id": "261227-002209",
-        "record_id": "261227-002209-1",
-        "record_type": "ns2:AnimalPresenceObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": true,
-        "exclusion_reason": null,
-        "validity_status": "definedByValidityTimeSpec",
-        "department": "54",
-        "road": "A31",
-        "town": "Maxéville",
-        "coordinates": [
-          6.1419115,
-          48.70806
-        ],
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "3"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          }
-        ],
-        "details": [
-          "situé 138 m au nord de Nancy Gentilly",
-          "Maxéville",
-          "A31"
-        ]
-      },
-      {
-        "situation_id": "261227-002209",
-        "record_id": "261227-002209-102",
+        "situation_id": "261228-000038",
+        "record_id": "261228-000038-1",
         "record_type": "ns2:VehicleObstruction",
         "category": "obstacle",
         "active": true,
-        "in_lorraine": true,
-        "exclusion_reason": null,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
         "validity_status": "definedByValidityTimeSpec",
-        "department": "54",
-        "road": "",
-        "town": "Maxéville",
-        "coordinates": [
-          6.1395035,
-          48.706535
-        ],
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
         "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
           {
             "field": "originalNumberOfLanes",
             "value": "3"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
           },
           {
             "field": "vehicleObstructionType",
@@ -1513,14 +775,14 @@
           }
         ],
         "details": [
-          "situé 1548 m à l'est de Nancy Laxou",
-          "sur bretelle de sortie",
-          "Maxéville"
+          "Sur 0 m",
+          "situé 764 m au nord de Les Ulis",
+          "DIR Île-de-France"
         ]
       },
       {
-        "situation_id": "261227-002210",
-        "record_id": "261227-002210-1",
+        "situation_id": "261228-000039",
+        "record_id": "261228-000039-1",
         "record_type": "ns2:VehicleObstruction",
         "category": "obstacle",
         "active": true,
@@ -1550,9 +812,104 @@
           }
         ],
         "details": [
-          "situé 4313 m à l'ouest de Kermestre",
-          "DIR Ouest/District de Vannes/CEI de Locminé",
-          "Baud"
+          "situé 1060 m au nord de Gouvets",
+          "DIR Nord-Ouest/District Manche-Calvados/PE Saint-Lô/CEI Fleury",
+          "Gouvets"
+        ]
+      },
+      {
+        "situation_id": "261228-000040",
+        "record_id": "261228-000040-1",
+        "record_type": "ns2:VehicleObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "originalNumberOfLanes",
+            "value": "5"
+          },
+          {
+            "field": "vehicleObstructionType",
+            "value": "brokenDownVehicle"
+          }
+        ],
+        "details": [
+          "Sur 0 m",
+          "situé 697 m à l'est de Créteil centre",
+          "DIR Île-de-France"
+        ]
+      },
+      {
+        "situation_id": "261228-000044",
+        "record_id": "261228-000044-1",
+        "record_type": "ns2:VehicleObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "vehicleObstructionType",
+            "value": "abandonedVehicle"
+          }
+        ],
+        "details": [
+          "situé 929 m à l'ouest de Porte de Rennes",
+          "DIR Ouest/District de Nantes/CEI de Nantes",
+          "Orvault"
+        ]
+      },
+      {
+        "situation_id": "261228-000045",
+        "record_id": "261228-000045-1",
+        "record_type": "ns2:VehicleObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "originalNumberOfLanes",
+            "value": "3"
+          },
+          {
+            "field": "vehicleObstructionType",
+            "value": "brokenDownVehicle"
+          }
+        ],
+        "details": [
+          "Sur 0 m",
+          "situé 0 m au nord de A6 / A10 / A6A / A6B",
+          "DIR Île-de-France"
         ]
       }
     ]
