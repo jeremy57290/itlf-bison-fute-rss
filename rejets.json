@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-30T02:54:20.389641+00:00",
-  "accepted": 1,
+  "generated_at": "2026-12-30T10:05:57.137051+00:00",
+  "accepted": 9,
   "management_published_records": {
     "lane": 2
   },
   "management_published_situations": 1,
   "rejected_by_reason": {
-    "unrecognized_category": 166,
-    "outside_department": 45,
+    "unrecognized_category": 182,
+    "outside_department": 89,
     "inactive_or_outside_validity": 39
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 77,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 88,
     "ns2:ReroutingManagement": 40,
     "ns2:SpeedManagement": 24,
-    "ns2:GeneralNetworkManagement": 9,
+    "ns2:WeatherRelatedRoadConditions": 11,
+    "ns2:GeneralNetworkManagement": 10,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 8,
-    "ns2:WeatherRelatedRoadConditions": 7,
     "ns2:RoadsideServiceDisruption": 1
   },
   "inactive_statuses": {
@@ -24,7 +24,8 @@
     "suspended": 2
   },
   "unknown_types_in_lorraine": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 3
+    "ns2:RoadOrCarriagewayOrLaneManagement": 3,
+    "ns2:GeneralNetworkManagement": 1
   },
   "unknown_types_in_lorraine_examples": {
     "ns2:RoadOrCarriagewayOrLaneManagement": [
@@ -73,6 +74,23 @@
           "début : situé 3355 m à l'ouest de Saint-Dié, fin : situé 618 m à l'est de Saint-Dié"
         ]
       }
+    ],
+    "ns2:GeneralNetworkManagement": [
+      {
+        "situation_id": "261230-000415",
+        "record_id": "261230-000415-102",
+        "department": "54",
+        "road": "",
+        "town": "",
+        "coordinates": [
+          5.750174,
+          49.517025
+        ],
+        "details": [
+          "La mesure est obligatoire",
+          "situé 3933 m au nord de Mexy"
+        ]
+      }
     ]
   },
   "unknown_types_inactive": {
@@ -83,7 +101,7 @@
     "ns2:WeatherRelatedRoadConditions": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 94
+    "outside_department": 109
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
