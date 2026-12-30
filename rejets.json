@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-30T17:38:05.092307+00:00",
-  "accepted": 3,
+  "generated_at": "2026-12-30T22:56:20.574745+00:00",
+  "accepted": 5,
   "management_published_records": {
     "lane": 2
   },
   "management_published_situations": 1,
   "rejected_by_reason": {
-    "unrecognized_category": 184,
-    "outside_department": 86,
-    "inactive_or_outside_validity": 46
+    "unrecognized_category": 183,
+    "outside_department": 50,
+    "inactive_or_outside_validity": 42
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 82,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 83,
     "ns2:ReroutingManagement": 40,
     "ns2:SpeedManagement": 24,
-    "ns2:GeneralNetworkManagement": 15,
-    "ns2:WeatherRelatedRoadConditions": 11,
+    "ns2:GeneralNetworkManagement": 14,
+    "ns2:WeatherRelatedRoadConditions": 12,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 8,
-    "ns2:NonWeatherRelatedRoadConditions": 2,
     "ns2:RoadsideServiceDisruption": 1,
     "ns2:OperatorAction": 1
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 44,
+    "definedByValidityTimeSpec": 40,
     "suspended": 2
   },
   "unknown_types_in_lorraine": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 3
+    "ns2:RoadOrCarriagewayOrLaneManagement": 3,
+    "ns2:GeneralNetworkManagement": 1
   },
   "unknown_types_in_lorraine_examples": {
     "ns2:RoadOrCarriagewayOrLaneManagement": [
@@ -75,10 +75,27 @@
           "début : situé 3355 m à l'ouest de Saint-Dié, fin : situé 618 m à l'est de Saint-Dié"
         ]
       }
+    ],
+    "ns2:GeneralNetworkManagement": [
+      {
+        "situation_id": "261230-002019",
+        "record_id": "261230-002019-102",
+        "department": "54",
+        "road": "",
+        "town": "",
+        "coordinates": [
+          6.1117616,
+          48.69442
+        ],
+        "details": [
+          "Suite à neutralisation de voie de droite sur A33 du PR 0+000 au 1+300 pour évacuation d'un PL accidenté. La mesure est obligatoire",
+          "situé 802 m à l'ouest de Nancy Laxou"
+        ]
+      }
     ]
   },
   "unknown_types_inactive": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 34,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 32,
     "ns2:ReroutingManagement": 26,
     "ns2:SpeedManagement": 6,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 3,
