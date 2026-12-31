@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-31T11:19:02.246239+00:00",
-  "accepted": 4,
+  "generated_at": "2026-12-31T18:52:55.402216+00:00",
+  "accepted": 2,
   "management_published_records": {
     "lane": 2
   },
   "management_published_situations": 1,
   "rejected_by_reason": {
-    "unrecognized_category": 200,
-    "outside_department": 72,
-    "inactive_or_outside_validity": 44
+    "unrecognized_category": 191,
+    "outside_department": 95,
+    "inactive_or_outside_validity": 58
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 84,
-    "ns2:ReroutingManagement": 40,
-    "ns2:WeatherRelatedRoadConditions": 28,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 82,
+    "ns2:ReroutingManagement": 41,
     "ns2:SpeedManagement": 24,
+    "ns2:WeatherRelatedRoadConditions": 20,
     "ns2:GeneralNetworkManagement": 13,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 8,
-    "ns2:RoadsideServiceDisruption": 1,
-    "ns2:OperatorAction": 1,
-    "ns2:WinterDrivingManagement": 1
+    "ns2:OperatorAction": 2,
+    "ns2:RoadsideServiceDisruption": 1
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 42,
+    "definedByValidityTimeSpec": 56,
     "suspended": 2
   },
   "unknown_types_in_lorraine": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 3
+    "ns2:RoadOrCarriagewayOrLaneManagement": 3,
+    "ns2:WeatherRelatedRoadConditions": 1
   },
   "unknown_types_in_lorraine_examples": {
     "ns2:RoadOrCarriagewayOrLaneManagement": [
@@ -75,18 +75,35 @@
           "début : situé 3355 m à l'ouest de Saint-Dié, fin : situé 618 m à l'est de Saint-Dié"
         ]
       }
+    ],
+    "ns2:WeatherRelatedRoadConditions": [
+      {
+        "situation_id": "261231-001993",
+        "record_id": "261231-001993-1",
+        "department": "88",
+        "road": "N66",
+        "town": "",
+        "coordinates": [
+          6.8972006,
+          47.889523
+        ],
+        "details": [
+          "Traitement en cours",
+          "début : situé 738 m à l'est de Saint-Maurice-sur-Moselle, fin : situé 783 m à l'ouest de Morschwiller-le-Bas"
+        ]
+      }
     ]
   },
   "unknown_types_inactive": {
     "ns2:RoadOrCarriagewayOrLaneManagement": 32,
     "ns2:ReroutingManagement": 26,
-    "ns2:SpeedManagement": 6,
+    "ns2:SpeedManagement": 8,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 3,
     "ns2:WeatherRelatedRoadConditions": 1,
     "ns2:GeneralNetworkManagement": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 128
+    "outside_department": 116
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
