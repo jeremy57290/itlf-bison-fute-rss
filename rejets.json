@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-31T18:52:55.402216+00:00",
+  "generated_at": "2026-12-31T23:55:40.828183+00:00",
   "accepted": 2,
   "management_published_records": {
     "lane": 2
   },
   "management_published_situations": 1,
   "rejected_by_reason": {
-    "unrecognized_category": 191,
-    "outside_department": 95,
-    "inactive_or_outside_validity": 58
+    "unrecognized_category": 220,
+    "outside_department": 58,
+    "inactive_or_outside_validity": 59
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 82,
-    "ns2:ReroutingManagement": 41,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 84,
+    "ns2:WeatherRelatedRoadConditions": 47,
+    "ns2:ReroutingManagement": 40,
     "ns2:SpeedManagement": 24,
-    "ns2:WeatherRelatedRoadConditions": 20,
-    "ns2:GeneralNetworkManagement": 13,
+    "ns2:GeneralNetworkManagement": 14,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 8,
     "ns2:OperatorAction": 2,
     "ns2:RoadsideServiceDisruption": 1
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 56,
+    "definedByValidityTimeSpec": 57,
     "suspended": 2
   },
   "unknown_types_in_lorraine": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 3,
-    "ns2:WeatherRelatedRoadConditions": 1
+    "ns2:WeatherRelatedRoadConditions": 4,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 3
   },
   "unknown_types_in_lorraine_examples": {
     "ns2:RoadOrCarriagewayOrLaneManagement": [
@@ -78,8 +78,38 @@
     ],
     "ns2:WeatherRelatedRoadConditions": [
       {
-        "situation_id": "261231-001993",
-        "record_id": "261231-001993-1",
+        "situation_id": "270101-000007",
+        "record_id": "270101-000007-1",
+        "department": "88",
+        "road": "N57",
+        "town": "",
+        "coordinates": [
+          6.443893,
+          47.932777
+        ],
+        "details": [
+          "Traitement en cours",
+          "début : situé 2125 m au sud de Remiremont, fin : situé 9409 m au nord de Fougerolles"
+        ]
+      },
+      {
+        "situation_id": "270101-000008",
+        "record_id": "270101-000008-1",
+        "department": "88",
+        "road": "N66",
+        "town": "",
+        "coordinates": [
+          6.789415,
+          47.873047
+        ],
+        "details": [
+          "Traitement en cours",
+          "début : situé 713 m à l'est de Saulx, fin : situé 7102 m à l'ouest de Col de Bussang"
+        ]
+      },
+      {
+        "situation_id": "270101-000009",
+        "record_id": "270101-000009-1",
         "department": "88",
         "road": "N66",
         "town": "",
@@ -91,6 +121,21 @@
           "Traitement en cours",
           "début : situé 738 m à l'est de Saint-Maurice-sur-Moselle, fin : situé 783 m à l'ouest de Morschwiller-le-Bas"
         ]
+      },
+      {
+        "situation_id": "270101-000010",
+        "record_id": "270101-000010-1",
+        "department": "88",
+        "road": "N66",
+        "town": "",
+        "coordinates": [
+          6.6959634,
+          47.907257
+        ],
+        "details": [
+          "Traitement en cours",
+          "début : situé 8409 m à l'est de Remiremont, fin : situé 6028 m à l'ouest de Le Thillot"
+        ]
       }
     ]
   },
@@ -98,12 +143,12 @@
     "ns2:RoadOrCarriagewayOrLaneManagement": 32,
     "ns2:ReroutingManagement": 26,
     "ns2:SpeedManagement": 8,
-    "ns2:GeneralInstructionOrMessageToRoadUsers": 3,
+    "ns2:GeneralInstructionOrMessageToRoadUsers": 4,
     "ns2:WeatherRelatedRoadConditions": 1,
     "ns2:GeneralNetworkManagement": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 116
+    "outside_department": 141
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
