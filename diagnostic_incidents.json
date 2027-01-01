@@ -1,16 +1,16 @@
 {
-  "generated_at": "2027-01-01T13:24:35.997115+00:00",
+  "generated_at": "2027-01-01T20:57:02.633539+00:00",
   "counts": {
     "accident": {
-      "total_in_source": 11,
+      "total_in_source": 10,
       "inactive_or_outside_validity": 1,
-      "outside_lorraine_or_unlocated": 10
+      "outside_lorraine_or_unlocated": 9
     },
     "obstacle": {
-      "total_in_source": 76,
-      "outside_lorraine_or_unlocated": 65,
-      "inactive_or_outside_validity": 6,
-      "active_in_lorraine": 5
+      "total_in_source": 94,
+      "outside_lorraine_or_unlocated": 76,
+      "inactive_or_outside_validity": 3,
+      "active_in_lorraine": 15
     }
   },
   "records": {
@@ -78,8 +78,41 @@
         ]
       },
       {
-        "situation_id": "270101-000766",
-        "record_id": "270101-000766-1",
+        "situation_id": "270101-001684",
+        "record_id": "270101-001684-1",
+        "record_type": "ns2:Accident",
+        "category": "accident",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "3"
+          },
+          {
+            "field": "accidentType",
+            "value": "accident"
+          }
+        ],
+        "details": [
+          "situé 929 m au nord de Floirac centre",
+          "Bouliac",
+          "N230"
+        ]
+      },
+      {
+        "situation_id": "270101-002028",
+        "record_id": "270101-002028-1",
         "record_type": "ns2:Accident",
         "category": "accident",
         "active": true,
@@ -105,14 +138,47 @@
           }
         ],
         "details": [
-          "CIGT Lille",
-          "situé 1485 m à l'ouest de Vicq - Quarouble",
-          "Onnaing"
+          "VL en panne sur champ du comte",
+          "situé 672 m au nord de La Léchère Sud",
+          "La Léchère"
         ]
       },
       {
-        "situation_id": "270101-000813",
-        "record_id": "270101-000813-1",
+        "situation_id": "270101-002219",
+        "record_id": "270101-002219-1",
+        "record_type": "ns2:Accident",
+        "category": "accident",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "accidentType",
+            "value": "accident"
+          }
+        ],
+        "details": [
+          "situé 2217 m à l'est de Les Gaillons",
+          "Saint-Hilaire-le-Châtel",
+          "N12"
+        ]
+      },
+      {
+        "situation_id": "270101-002289",
+        "record_id": "270101-002289-1",
         "record_type": "ns2:Accident",
         "category": "accident",
         "active": true,
@@ -138,43 +204,14 @@
           }
         ],
         "details": [
-          "situé 5725 m au nord de 50193",
-          "Miramas",
-          "N569"
+          "VL accidenté dans le fossé à l'entrée de Landry",
+          "Landry",
+          "D87"
         ]
       },
       {
-        "situation_id": "270101-000851",
-        "record_id": "270101-000851-1",
-        "record_type": "ns2:Accident",
-        "category": "accident",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "originalNumberOfLanes",
-            "value": "4"
-          },
-          {
-            "field": "accidentType",
-            "value": "accident"
-          }
-        ],
-        "details": [
-          "Accident impliquant plusieurs véhicules - AVP impliquant 3 VL(C1690)",
-          "Paris - 18ème arrondissement",
-          "75000C02"
-        ]
-      },
-      {
-        "situation_id": "270101-000867",
-        "record_id": "270101-000867-1",
+        "situation_id": "270101-002315",
+        "record_id": "270101-002315-1",
         "record_type": "ns2:Accident",
         "category": "accident",
         "active": true,
@@ -192,7 +229,39 @@
           },
           {
             "field": "originalNumberOfLanes",
-            "value": "2"
+            "value": "1"
+          },
+          {
+            "field": "accidentType",
+            "value": "accident"
+          }
+        ],
+        "details": [
+          "Onet-le-Château",
+          "N88"
+        ]
+      },
+      {
+        "situation_id": "270101-002342",
+        "record_id": "270101-002342-1",
+        "record_type": "ns2:Accident",
+        "category": "accident",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "1"
           },
           {
             "field": "accidentType",
@@ -201,13 +270,38 @@
         ],
         "details": [
           "CIGT Lille",
-          "situé 7839 m au sud de Orchies",
-          "Rosult"
+          "Sur 500 m",
+          "situé 0 m au sud de 12091"
         ]
       },
       {
-        "situation_id": "270101-000885",
-        "record_id": "270101-000885-1",
+        "situation_id": "270101-002334",
+        "record_id": "270101-002334-1",
+        "record_type": "ns2:Accident",
+        "category": "accident",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "accidentType",
+            "value": "accident"
+          }
+        ],
+        "details": [
+          "CEI Etagnac",
+          "situé 4197 m à l'ouest de Étagnac",
+          "Chassenon"
+        ]
+      },
+      {
+        "situation_id": "270101-002343",
+        "record_id": "270101-002343-1",
         "record_type": "ns2:Accident",
         "category": "accident",
         "active": true,
@@ -233,121 +327,9 @@
           }
         ],
         "details": [
-          "situé 5913 m à l'ouest de La Chapelle-Neuve - Bonvallon",
-          "sur bretelle de sortie",
-          "onConnector"
-        ]
-      },
-      {
-        "situation_id": "270101-000948",
-        "record_id": "270101-000948-1",
-        "record_type": "ns2:Accident",
-        "category": "accident",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "1"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "accidentType",
-            "value": "accident"
-          }
-        ],
-        "details": [
-          "situé 955 m au sud de Porte du Vignoble",
-          "Basse-Goulaine",
-          "N844"
-        ]
-      },
-      {
-        "situation_id": "270101-001030",
-        "record_id": "270101-001030-1",
-        "record_type": "ns2:Accident",
-        "category": "accident",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "accidentType",
-            "value": "accident"
-          }
-        ],
-        "details": [
-          "situé 2998 m au nord de Argentan Sud",
-          "Argenton-sur-Creuse",
-          "A20"
-        ]
-      },
-      {
-        "situation_id": "270101-001033",
-        "record_id": "270101-001033-1",
-        "record_type": "ns2:Accident",
-        "category": "accident",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "originalNumberOfLanes",
-            "value": "4"
-          },
-          {
-            "field": "accidentType",
-            "value": "accident"
-          }
-        ],
-        "details": [
-          "Sur 0 m",
-          "situé 743 m à l'ouest de Argenteuil",
-          "Sannois"
-        ]
-      },
-      {
-        "situation_id": "270101-001038",
-        "record_id": "270101-001038-1",
-        "record_type": "ns2:Accident",
-        "category": "accident",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "accidentType",
-            "value": "accident"
-          }
-        ],
-        "details": [
-          "situé 854 m au sud de Uzerche sud - Vigeois",
-          "Vigeois",
-          "A20"
+          "situé 5001 m à l'ouest de Guidel",
+          "Rédené",
+          "N165"
         ]
       }
     ],
@@ -734,9 +716,9 @@
         ]
       },
       {
-        "situation_id": "270101-000258",
-        "record_id": "270101-000258-1",
-        "record_type": "ns2:VehicleObstruction",
+        "situation_id": "270101-001113",
+        "record_id": "270101-001113-1",
+        "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
         "active": true,
         "in_lorraine": false,
@@ -752,28 +734,288 @@
             "value": "0"
           },
           {
-            "field": "originalNumberOfLanes",
-            "value": "2"
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Arbre sur chaussée + câbles",
+          "DIR Centre-Est",
+          "Saint-Paul"
+        ]
+      },
+      {
+        "situation_id": "270101-001247",
+        "record_id": "270101-001247-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
           },
           {
             "field": "mobilityType",
             "value": "stationary"
           },
           {
-            "field": "vehicleObstructionType",
-            "value": "abandonedVehicle"
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
           }
         ],
         "details": [
-          "situé 2069 m à l'ouest de Vannes centre - Tréalvé",
-          "DIR Ouest/District de Vannes/CEI de Vannes",
-          "Vannes"
+          "Arbre sur chaussée",
+          "DIR Centre-Est",
+          "Le Pont-de-Beauvoisin"
         ]
       },
       {
-        "situation_id": "270101-000589",
-        "record_id": "270101-000589-1",
-        "record_type": "ns2:VehicleObstruction",
+        "situation_id": "270101-001287",
+        "record_id": "270101-001287-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Arbre sur chaussée",
+          "DIR Centre-Est",
+          "Le Châtelard"
+        ]
+      },
+      {
+        "situation_id": "270101-001301",
+        "record_id": "270101-001301-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Arbre sur chaussée",
+          "DIR Centre-Est",
+          "Grésy-sur-Aix"
+        ]
+      },
+      {
+        "situation_id": "270101-001329",
+        "record_id": "270101-001329-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Arbre sur chaussée",
+          "DIR Centre-Est",
+          "La Biolle"
+        ]
+      },
+      {
+        "situation_id": "270101-001348",
+        "record_id": "270101-001348-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Chutes d'arbres au niveau de la Balme",
+          "DIR Centre-Est",
+          "La Balme"
+        ]
+      },
+      {
+        "situation_id": "270101-001513",
+        "record_id": "270101-001513-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Arbre sur chaussée",
+          "DIR Centre-Est",
+          "Ugine"
+        ]
+      },
+      {
+        "situation_id": "270101-001534",
+        "record_id": "270101-001534-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Arbre sur chaussée",
+          "DIR Centre-Est",
+          "Albertville"
+        ]
+      },
+      {
+        "situation_id": "270101-001543",
+        "record_id": "270101-001543-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Arbre sur chaussée",
+          "DIR Centre-Est",
+          "Sonnaz"
+        ]
+      },
+      {
+        "situation_id": "270101-001549",
+        "record_id": "270101-001549-1",
+        "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
         "active": true,
         "in_lorraine": false,
@@ -793,19 +1035,233 @@
             "value": "1"
           },
           {
-            "field": "vehicleObstructionType",
-            "value": "abandonedVehicle"
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
           }
         ],
         "details": [
-          "situé 6522 m à l'ouest de Briançon centre",
-          "DIR Méditerranée/District Alpes du Sud/CEI L'Argentière",
-          "Saint-Martin-de-Queyrières"
+          "Chute d'un arbre à la sortie des Echelles => Chambéry",
+          "DIR Centre-Est",
+          "Les Échelles"
         ]
       },
       {
-        "situation_id": "270101-000680",
-        "record_id": "270101-000680-1",
+        "situation_id": "270101-001562",
+        "record_id": "270101-001562-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Arbres sur chaussée",
+          "DIR Centre-Est",
+          "Le Châtelard"
+        ]
+      },
+      {
+        "situation_id": "270101-001618",
+        "record_id": "270101-001618-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Arbre sur chaussée",
+          "DIR Centre-Est",
+          "Yenne"
+        ]
+      },
+      {
+        "situation_id": "270101-001631",
+        "record_id": "270101-001631-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Arbre sur chaussée",
+          "DIR Centre-Est",
+          "Tresserve"
+        ]
+      },
+      {
+        "situation_id": "270101-001649",
+        "record_id": "270101-001649-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "1"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Chute d'arbre => Vimine",
+          "DIR Centre-Est",
+          "Saint-Sulpice"
+        ]
+      },
+      {
+        "situation_id": "270101-001688",
+        "record_id": "270101-001688-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "1"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Chute d'un arbre au niveau de St Helene sur Isère",
+          "DIR Centre-Est",
+          "Sainte-Hélène-sur-Isère"
+        ]
+      },
+      {
+        "situation_id": "270101-001722",
+        "record_id": "270101-001722-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "1"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Chute d'un arbre à Trévignin",
+          "DIR Centre-Est",
+          "Montcel"
+        ]
+      },
+      {
+        "situation_id": "270101-001738",
+        "record_id": "270101-001738-102",
         "record_type": "ns2:VehicleObstruction",
         "category": "obstacle",
         "active": true,
@@ -835,9 +1291,307 @@
           }
         ],
         "details": [
-          "situé 2049 m à l'est de Aire du Val-des-Fontaines",
-          "DIR Nord-Ouest/District Rouen/PE Sud/CEI Gonfreville-L'Orcher",
-          "La Cerlangue"
+          "situé 7080 m au sud de Échangeur de Fontaine",
+          "DIR Nord-Ouest/District Normandie-Centre/CEI Vendôme",
+          "Lisle"
+        ]
+      },
+      {
+        "situation_id": "270101-001738",
+        "record_id": "270101-001738-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "situé 7080 m au sud de Échangeur de Fontaine",
+          "DIR Nord-Ouest/District Normandie-Centre/CEI Vendôme",
+          "Lisle"
+        ]
+      },
+      {
+        "situation_id": "270101-001776",
+        "record_id": "270101-001776-1",
+        "record_type": "ns2:VehicleObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "1"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "vehicleObstructionType",
+            "value": "brokenDownVehicle"
+          }
+        ],
+        "details": [
+          "VL en panne en voie de gauche au niveau de la bretelle de sortie de Centron dans le sens Moûtiers => Aime.",
+          "situé 17526 m à l'ouest de Bourg-Saint-Maurice Gare",
+          "DIR Centre-Est/District Chambéry-Grenoble/CEI Aigueblanche"
+        ]
+      },
+      {
+        "situation_id": "270101-001747",
+        "record_id": "270101-001747-102",
+        "record_type": "ns2:EnvironmentalObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": true,
+        "exclusion_reason": null,
+        "validity_status": "definedByValidityTimeSpec",
+        "department": "88",
+        "road": "N57",
+        "town": "Nomexy",
+        "coordinates": [
+          6.3718295,
+          48.303467
+        ],
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          }
+        ],
+        "details": [
+          "situé 1040 m au nord de Nomexy",
+          "Nomexy",
+          "N57"
+        ]
+      },
+      {
+        "situation_id": "270101-001747",
+        "record_id": "270101-001747-1",
+        "record_type": "ns2:EnvironmentalObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": true,
+        "exclusion_reason": null,
+        "validity_status": "definedByValidityTimeSpec",
+        "department": "88",
+        "road": "",
+        "town": "Nomexy",
+        "coordinates": [
+          6.377009,
+          48.295784
+        ],
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          }
+        ],
+        "details": [
+          "situé 19 m au nord de Nomexy",
+          "sur bretelle de sortie",
+          "Nomexy"
+        ]
+      },
+      {
+        "situation_id": "270101-001833",
+        "record_id": "270101-001833-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Chute d'un arbre à la sortie de Queige => Beaufort",
+          "DIR Centre-Est",
+          "Queige"
+        ]
+      },
+      {
+        "situation_id": "270101-001835",
+        "record_id": "270101-001835-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Câble au dessus de la chaussée",
+          "DIR Centre-Est",
+          "Saint-Béron"
+        ]
+      },
+      {
+        "situation_id": "270101-001880",
+        "record_id": "270101-001880-1",
+        "record_type": "ns2:EnvironmentalObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [],
+        "details": [
+          "CEI Périgueux",
+          "situé 1596 m au nord de Saint-Laurent-sur-Manoire",
+          "DIR Centre-Ouest/District Périgueux/CEI Périgueux"
+        ]
+      },
+      {
+        "situation_id": "270101-001905",
+        "record_id": "270101-001905-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Arbre sur chaussée",
+          "DIR Centre-Est",
+          "Queige"
+        ]
+      },
+      {
+        "situation_id": "270101-001910",
+        "record_id": "270101-001910-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Chute d'un arbre",
+          "DIR Centre-Est",
+          "Albens"
         ]
       },
       {
@@ -866,8 +1620,8 @@
         ]
       },
       {
-        "situation_id": "270101-000708",
-        "record_id": "270101-000708-1",
+        "situation_id": "270101-001945",
+        "record_id": "270101-001945-1",
         "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
         "active": true,
@@ -882,224 +1636,6 @@
           {
             "field": "numberOfLanesRestricted",
             "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "1"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "obstructionType",
-            "value": "obstructionOnTheRoad"
-          }
-        ],
-        "details": [
-          "Arbre sur la chaussée entre Portout et Chanaz",
-          "DIR Centre-Est",
-          "Chanaz"
-        ]
-      },
-      {
-        "situation_id": "270101-000712",
-        "record_id": "270101-000712-102",
-        "record_type": "ns2:EnvironmentalObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          }
-        ],
-        "details": [
-          "situé 833 m à l'ouest de Belle Alouette",
-          "DIR Ouest/District de Vannes/CEI de Locminé",
-          "La Croix-Helléan"
-        ]
-      },
-      {
-        "situation_id": "270101-000712",
-        "record_id": "270101-000712-1",
-        "record_type": "ns2:GeneralObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "obstructionType",
-            "value": "obstructionOnTheRoad"
-          }
-        ],
-        "details": [
-          "situé 833 m à l'ouest de Belle Alouette",
-          "DIR Ouest/District de Vannes/CEI de Locminé",
-          "La Croix-Helléan"
-        ]
-      },
-      {
-        "situation_id": "270101-000756",
-        "record_id": "270101-000756-1",
-        "record_type": "ns2:VehicleObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
-          }
-        ],
-        "details": [
-          "situé 235 m au sud de Cestas",
-          "DIR Atlantique/District de Gironde/CEI de Mios",
-          "Cestas"
-        ]
-      },
-      {
-        "situation_id": "270101-000768",
-        "record_id": "270101-000768-1",
-        "record_type": "ns2:EnvironmentalObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          }
-        ],
-        "details": [
-          "situé 11175 m à l'est de Esternay",
-          "Mœurs-Verdey",
-          "N4"
-        ]
-      },
-      {
-        "situation_id": "270101-000778",
-        "record_id": "270101-000778-1",
-        "record_type": "ns2:GeneralObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "1"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "obstructionType",
-            "value": "obstructionOnTheRoad"
-          }
-        ],
-        "details": [
-          "Chute d'arbre sortie du montcel",
-          "DIR Centre-Est",
-          "Montcel"
-        ]
-      },
-      {
-        "situation_id": "270101-000814",
-        "record_id": "270101-000814-1",
-        "record_type": "ns2:GeneralObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "1"
           },
           {
             "field": "mobilityType",
@@ -1113,74 +1649,12 @@
         "details": [
           "Arbre sur chaussée",
           "DIR Centre-Est",
-          "Saint-Béron"
+          "La Balme"
         ]
       },
       {
-        "situation_id": "270101-000725",
-        "record_id": "270101-000725-1",
-        "record_type": "ns2:VehicleObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
-          }
-        ],
-        "details": [
-          "situé 4844 m au nord de Tendu",
-          "DIR Centre-Ouest/District A20/CEI Argenton",
-          "Tendu"
-        ]
-      },
-      {
-        "situation_id": "270101-000829",
-        "record_id": "270101-000829-1",
-        "record_type": "ns2:VehicleObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
-          }
-        ],
-        "details": [
-          "CIGT Lille",
-          "situé 417 m au nord de Marcq-en-Barœul Z.I. Pilaterie",
-          "DIR Nord/District Lille/CEI de Lille Ouest"
-        ]
-      },
-      {
-        "situation_id": "270101-000836",
-        "record_id": "270101-000836-1",
+        "situation_id": "270101-001973",
+        "record_id": "270101-001973-1",
         "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
         "active": true,
@@ -1195,10 +1669,6 @@
           {
             "field": "numberOfLanesRestricted",
             "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
           },
           {
             "field": "mobilityType",
@@ -1210,14 +1680,14 @@
           }
         ],
         "details": [
-          "situé 10076 m au sud de Échangeur de Fontaine",
-          "DIR Nord-Ouest/District Normandie-Centre/CEI Vendôme",
-          "Saint-Ouen"
+          "Arbre sur la chaussée",
+          "DIR Centre-Est",
+          "Ugine"
         ]
       },
       {
-        "situation_id": "270101-000854",
-        "record_id": "270101-000854-1",
+        "situation_id": "270101-001985",
+        "record_id": "270101-001985-1",
         "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
         "active": true,
@@ -1234,10 +1704,6 @@
             "value": "0"
           },
           {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
             "field": "mobilityType",
             "value": "stationary"
           },
@@ -1247,48 +1713,56 @@
           }
         ],
         "details": [
-          "situé 769 m à l'est de Châteaulin Port-Launay",
-          "DIR Ouest/District de Brest/CEI de Châteauneuf-du-Faou",
-          "Châteaulin"
+          "arbre sur chaussée",
+          "DIR Centre-Est",
+          "Montagnole"
         ]
       },
       {
-        "situation_id": "270101-000886",
-        "record_id": "270101-000886-1",
+        "situation_id": "270101-002024",
+        "record_id": "270101-002024-1",
         "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
-        "active": false,
+        "active": true,
         "in_lorraine": false,
-        "exclusion_reason": "inactive_or_outside_validity",
+        "exclusion_reason": "outside_department",
         "validity_status": "definedByValidityTimeSpec",
         "department": null,
         "road": null,
         "town": null,
         "coordinates": null,
         "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
           {
             "field": "originalNumberOfLanes",
             "value": "1"
           },
           {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
             "field": "obstructionType",
             "value": "obstructionOnTheRoad"
           }
         ],
         "details": [
-          "situé 15231 m au sud de Mouchard",
-          "Rennes-sur-Loue",
-          "N83"
+          "Chute d'un arbre à Montcel",
+          "DIR Centre-Est",
+          "Montcel"
         ]
       },
       {
-        "situation_id": "270101-000900",
-        "record_id": "270101-000900-1",
-        "record_type": "ns2:EnvironmentalObstruction",
+        "situation_id": "270101-002038",
+        "record_id": "270101-002038-1",
+        "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
-        "active": false,
+        "active": true,
         "in_lorraine": false,
-        "exclusion_reason": "inactive_or_outside_validity",
+        "exclusion_reason": "outside_department",
         "validity_status": "definedByValidityTimeSpec",
         "department": null,
         "road": null,
@@ -1296,20 +1770,32 @@
         "coordinates": null,
         "subtypes": [
           {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
             "field": "originalNumberOfLanes",
             "value": "1"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
           }
         ],
         "details": [
-          "situé 4290 m à l'est de Fayl-Billot",
-          "La Quarte",
-          "N19"
+          "Chute d'un arbre",
+          "DIR Centre-Est",
+          "Montcel"
         ]
       },
       {
-        "situation_id": "270101-000903",
-        "record_id": "270101-000903-1",
-        "record_type": "ns2:VehicleObstruction",
+        "situation_id": "270101-002047",
+        "record_id": "270101-002047-1",
+        "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
         "active": true,
         "in_lorraine": false,
@@ -1333,93 +1819,19 @@
             "value": "stationary"
           },
           {
-            "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
-          }
-        ],
-        "details": [
-          "situé 1895 m au sud de Aire du Bois de Coudroy",
-          "DIR Nord-Ouest/District Rouen/PE Nord/CEI Bouttencourt",
-          "Callengeville"
-        ]
-      },
-      {
-        "situation_id": "270101-000894",
-        "record_id": "270101-000894-102",
-        "record_type": "ns2:GeneralObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
             "field": "obstructionType",
             "value": "obstructionOnTheRoad"
           }
         ],
         "details": [
-          "situé 2733 m à l'est de Montoir-de-Bretagne - Aérodrom",
-          "DIR Ouest/District de Nantes/CEI de Savenay",
-          "Montoir-de-Bretagne"
+          "VL en panne",
+          "situé 324 m à l'est de La Madeleine",
+          "DIR Centre-Est/District Chambéry-Grenoble/CEI Chambéry"
         ]
       },
       {
-        "situation_id": "270101-000894",
-        "record_id": "270101-000894-1",
-        "record_type": "ns2:GeneralObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "obstructionType",
-            "value": "obstructionOnTheRoad"
-          }
-        ],
-        "details": [
-          "situé 5387 m à l'est de Montoir-de-Bretagne - Aérodrom",
-          "DIR Ouest/District de Nantes/CEI de Savenay",
-          "sur bretelle d'entrée"
-        ]
-      },
-      {
-        "situation_id": "270101-000908",
-        "record_id": "270101-000908-102",
+        "situation_id": "270101-002081",
+        "record_id": "270101-002081-1",
         "record_type": "ns2:VehicleObstruction",
         "category": "obstacle",
         "active": true,
@@ -1449,51 +1861,14 @@
           }
         ],
         "details": [
-          "situé 26 m à l'ouest de Caen Éterville",
-          "DIR Nord-Ouest/District Manche-Calvados/PE Caen/CEI Mondeville",
-          "Éterville"
+          "VL en panne au niveau bretelle de sortie de Centron, dan le sens Moûtiers => Aime",
+          "situé 70 m à l'ouest de Centron Nord",
+          "DIR Centre-Est/District Chambéry-Grenoble/CEI Aigueblanche"
         ]
       },
       {
-        "situation_id": "270101-000908",
-        "record_id": "270101-000908-1",
-        "record_type": "ns2:GeneralObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "obstructionType",
-            "value": "obstructionOnTheRoad"
-          }
-        ],
-        "details": [
-          "situé 26 m à l'ouest de Caen Éterville",
-          "DIR Nord-Ouest/District Manche-Calvados/PE Caen/CEI Mondeville",
-          "Éterville"
-        ]
-      },
-      {
-        "situation_id": "270101-000924",
-        "record_id": "270101-000924-1",
+        "situation_id": "270101-002085",
+        "record_id": "270101-002085-1",
         "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
         "active": true,
@@ -1521,13 +1896,13 @@
         "details": [
           "Arbre sur chaussée",
           "DIR Centre-Est",
-          "Chignin"
+          "La Chapelle-Saint-Martin"
         ]
       },
       {
-        "situation_id": "270101-000943",
-        "record_id": "270101-000943-1",
-        "record_type": "ns2:VehicleObstruction",
+        "situation_id": "270101-002124",
+        "record_id": "270101-002124-1",
+        "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
         "active": true,
         "in_lorraine": false,
@@ -1543,47 +1918,95 @@
             "value": "0"
           },
           {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Chute d'un arbre",
+          "DIR Centre-Est",
+          "Esserts-Blay"
+        ]
+      },
+      {
+        "situation_id": "270101-002008",
+        "record_id": "270101-002008-102",
+        "record_type": "ns2:EnvironmentalObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": true,
+        "exclusion_reason": null,
+        "validity_status": "definedByValidityTimeSpec",
+        "department": "54",
+        "road": "N4",
+        "town": "Choloy-Ménillot",
+        "coordinates": [
+          5.8368015,
+          48.659252
+        ],
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
             "field": "originalNumberOfLanes",
             "value": "2"
           },
           {
             "field": "mobilityType",
             "value": "stationary"
-          },
-          {
-            "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
           }
         ],
         "details": [
-          "situé 2232 m au nord de Veneix",
-          "DIR Massif-Central/District Nord/CEI Issoire",
-          "Coudes"
+          "situé 2763 m à l'ouest de Toul",
+          "Choloy-Ménillot",
+          "N4"
         ]
       },
       {
-        "situation_id": "270101-000950",
-        "record_id": "270101-000950-1",
+        "situation_id": "270101-002008",
+        "record_id": "270101-002008-1",
         "record_type": "ns2:EnvironmentalObstruction",
         "category": "obstacle",
         "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
+        "in_lorraine": true,
+        "exclusion_reason": null,
         "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [],
+        "department": "54",
+        "road": "N4",
+        "town": "Domgermain",
+        "coordinates": [
+          5.8586454,
+          48.649532
+        ],
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          }
+        ],
         "details": [
-          "CEI Varennes-sur-Allier",
-          "Uniquement de jour",
-          "situé 15776 m à l'ouest de Lapalisse"
+          "début : situé 9382 m à l'est de Pagny-sur-Meuse, fin : situé 807 m à l'ouest de Toul",
+          "Domgermain",
+          "N4"
         ]
       },
       {
-        "situation_id": "270101-000952",
-        "record_id": "270101-000952-1",
+        "situation_id": "270101-002164",
+        "record_id": "270101-002164-1",
         "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
         "active": true,
@@ -1613,47 +2036,14 @@
           }
         ],
         "details": [
-          "situé 178 m à l'est de Laurenan",
-          "DIR Ouest/District de Saint-Brieuc/CEI de Loudéac",
-          "sur bretelle de sortie"
+          "Chute d'un arbre au niveau de la Bathie dans le sens Albertville =>Moûtiers",
+          "situé 1799 m au nord de Langon",
+          "DIR Centre-Est/District Chambéry-Grenoble/CEI Aigueblanche"
         ]
       },
       {
-        "situation_id": "270101-000953",
-        "record_id": "270101-000953-1",
-        "record_type": "ns2:EnvironmentalObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "1"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          }
-        ],
-        "details": [
-          "situé 30939 m à l'ouest de Massiac",
-          "AURA_DIRMC/District Centre AURA/CEI Murat",
-          "Laveissière"
-        ]
-      },
-      {
-        "situation_id": "270101-000960",
-        "record_id": "270101-000960-1",
+        "situation_id": "270101-002171",
+        "record_id": "270101-002171-1",
         "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
         "active": true,
@@ -1670,10 +2060,6 @@
             "value": "0"
           },
           {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
             "field": "mobilityType",
             "value": "stationary"
           },
@@ -1683,145 +2069,9 @@
           }
         ],
         "details": [
-          "situé 210 m à l'est de La Brohinière - Le Crouais",
-          "DIR Ouest/District de Rennes/CEI de Pleumeleuc",
-          "sur bretelle de sortie"
-        ]
-      },
-      {
-        "situation_id": "270101-000962",
-        "record_id": "270101-000962-1",
-        "record_type": "ns2:EnvironmentalObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          }
-        ],
-        "details": [
-          "situé 649 m à l'ouest de La Boissière",
-          "DIR Ouest/District de Brest/CEI de Saint-Thégonnec",
-          "sur bretelle de sortie"
-        ]
-      },
-      {
-        "situation_id": "270101-000963",
-        "record_id": "270101-000963-1",
-        "record_type": "ns2:VehicleObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
-          }
-        ],
-        "details": [
-          "Sur 0 m",
-          "situé 2429 m au nord de Mitry-Mory sud",
-          "DIR Île-de-France"
-        ]
-      },
-      {
-        "situation_id": "270101-000968",
-        "record_id": "270101-000968-1",
-        "record_type": "ns2:VehicleObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
-          }
-        ],
-        "details": [
-          "situé 3267 m au sud de Antrenas",
-          "DIR Massif-Central/District Nord/CEI Antrenas",
-          "Chirac"
-        ]
-      },
-      {
-        "situation_id": "270101-000969",
-        "record_id": "270101-000969-1",
-        "record_type": "ns2:GeneralObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "1"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "obstructionType",
-            "value": "obstructionOnTheRoad"
-          }
-        ],
-        "details": [
-          "situé 1793 m au nord de Fauville",
-          "DIR Nord-Ouest/District Normandie-Centre/CEI Évreux",
-          "Gravigny"
+          "Arbre sur chaussée",
+          "DIR Centre-Est",
+          "Traize"
         ]
       },
       {
@@ -1858,9 +2108,9 @@
         ]
       },
       {
-        "situation_id": "270101-000971",
-        "record_id": "270101-000971-1",
-        "record_type": "ns2:EnvironmentalObstruction",
+        "situation_id": "270101-002231",
+        "record_id": "270101-002231-1",
+        "record_type": "ns2:VehicleObstruction",
         "category": "obstacle",
         "active": true,
         "in_lorraine": false,
@@ -1874,87 +2124,25 @@
           {
             "field": "numberOfLanesRestricted",
             "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          }
-        ],
-        "details": [
-          "situé 5616 m à l'ouest de Loudéac - Trévé",
-          "DIR Ouest/District de Saint-Brieuc/CEI de Loudéac",
-          "Saint-Caradec"
-        ]
-      },
-      {
-        "situation_id": "270101-000736",
-        "record_id": "270101-000736-1",
-        "record_type": "ns2:EnvironmentalObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "2"
           },
           {
             "field": "originalNumberOfLanes",
             "value": "3"
           },
           {
-            "field": "mobilityType",
-            "value": "stationary"
+            "field": "vehicleObstructionType",
+            "value": "brokenDownVehicle"
           }
         ],
         "details": [
-          "CIGT Lille",
-          "début : situé 1084 m au nord de Aire de Phalempin, fin : situé 569 m au sud de Seclin",
-          "DIR Nord/District Lille/CEI de Lille 4 Cantons"
+          "situé 237 m au nord de Vitrolles",
+          "DIR Méditerranée/District Urbain/CAM",
+          "Vitrolles"
         ]
       },
       {
-        "situation_id": "270101-000972",
-        "record_id": "270101-000972-1",
-        "record_type": "ns2:GeneralObstruction",
-        "category": "obstacle",
-        "active": false,
-        "in_lorraine": false,
-        "exclusion_reason": "inactive_or_outside_validity",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "obstructionType",
-            "value": "incident"
-          }
-        ],
-        "details": [
-          "Arbre menaçant de tomber. Le patrouilleur DIR Est se rend sur place. Prudence.",
-          "situé 4172 m au nord de Étalans",
-          "L'Hôpital-du-Grosbois"
-        ]
-      },
-      {
-        "situation_id": "270101-000976",
-        "record_id": "270101-000976-1",
+        "situation_id": "270101-002260",
+        "record_id": "270101-002260-1",
         "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
         "active": true,
@@ -1971,6 +2159,10 @@
             "value": "0"
           },
           {
+            "field": "originalNumberOfLanes",
+            "value": "1"
+          },
+          {
             "field": "mobilityType",
             "value": "stationary"
           },
@@ -1980,53 +2172,27 @@
           }
         ],
         "details": [
-          "arbre sur chaussée",
+          "Chute d'un arbre sur la montée de la Rosière.",
           "DIR Centre-Est",
-          "Champagneux"
+          "Séez"
         ]
       },
       {
-        "situation_id": "270101-000979",
-        "record_id": "270101-000979-1",
-        "record_type": "ns2:GeneralObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "obstructionType",
-            "value": "obstructionOnTheRoad"
-          }
-        ],
-        "details": [
-          "Sur 0 m",
-          "situé 583 m au sud de Bièvres - Igny",
-          "DIR Île-de-France"
-        ]
-      },
-      {
-        "situation_id": "270101-000989",
-        "record_id": "270101-000989-1",
+        "situation_id": "270101-002214",
+        "record_id": "270101-002214-102",
         "record_type": "ns2:EnvironmentalObstruction",
         "category": "obstacle",
         "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
+        "in_lorraine": true,
+        "exclusion_reason": null,
         "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
+        "department": "57",
+        "road": "A31",
+        "town": "Lorry-Mardigny",
+        "coordinates": [
+          6.1048613,
+          48.990025
+        ],
         "subtypes": [
           {
             "field": "numberOfLanesRestricted",
@@ -2042,26 +2208,26 @@
           }
         ],
         "details": [
-          "situé 2106 m à l'ouest de Plouigneau - Kerdilès",
-          "DIR Ouest/District de Brest/CEI de Saint-Thégonnec",
-          "Plouigneau"
+          "situé 6006 m au nord de Lesménils",
+          "Lorry-Mardigny",
+          "A31"
         ]
       },
       {
-        "situation_id": "270101-000990",
-        "record_id": "270101-000990-1",
-        "record_type": "ns2:GeneralObstruction",
+        "situation_id": "270101-002214",
+        "record_id": "270101-002214-1",
+        "record_type": "ns2:EnvironmentalObstruction",
         "category": "obstacle",
         "active": true,
         "in_lorraine": true,
         "exclusion_reason": null,
         "validity_status": "definedByValidityTimeSpec",
         "department": "54",
-        "road": "N52",
-        "town": "Mont-Saint-Martin",
+        "road": "A31",
+        "town": "Bouxières-sous-Froidmont",
         "coordinates": [
-          5.7662807,
-          49.543682
+          6.1055436,
+          48.96683
         ],
         "subtypes": [
           {
@@ -2075,21 +2241,17 @@
           {
             "field": "mobilityType",
             "value": "stationary"
-          },
-          {
-            "field": "obstructionType",
-            "value": "obstructionOnTheRoad"
           }
         ],
         "details": [
-          "situé 3378 m au nord de Longwy",
-          "Mont-Saint-Martin",
-          "N52"
+          "début : situé 2265 m au sud de Fey, fin : situé 3418 m au nord de Lesménils",
+          "Bouxières-sous-Froidmont",
+          "A31"
         ]
       },
       {
-        "situation_id": "270101-000994",
-        "record_id": "270101-000994-1",
+        "situation_id": "270101-002261",
+        "record_id": "270101-002261-1",
         "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
         "active": true,
@@ -2117,12 +2279,12 @@
         "details": [
           "Arbre sur chaussée",
           "DIR Centre-Est",
-          "Saint-Jean-de-Couz"
+          "Bonvillaret"
         ]
       },
       {
-        "situation_id": "270101-000996",
-        "record_id": "270101-000996-1",
+        "situation_id": "270101-002270",
+        "record_id": "270101-002270-1",
         "record_type": "ns2:VehicleObstruction",
         "category": "obstacle",
         "active": true,
@@ -2136,7 +2298,7 @@
         "subtypes": [
           {
             "field": "numberOfLanesRestricted",
-            "value": "1"
+            "value": "0"
           },
           {
             "field": "originalNumberOfLanes",
@@ -2152,14 +2314,121 @@
           }
         ],
         "details": [
-          "situé 7167 m à l'ouest de Saint-Côme-du-Mont",
-          "DIR Nord-Ouest/District Manche-Calvados/PE Saint-Lô/CEI Valognes",
-          "Sainte-Mère-Église"
+          "situé 853 m au nord de Cadaujac - Martillac",
+          "DIR Atlantique/District de Gironde/CEI de Villenave-d'Ornon",
+          "Cadaujac"
         ]
       },
       {
-        "situation_id": "270101-000998",
-        "record_id": "270101-000998-1",
+        "situation_id": "270101-002271",
+        "record_id": "270101-002271-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "DIR Sud-Ouest",
+          "Gimont",
+          "N124"
+        ]
+      },
+      {
+        "situation_id": "270101-002305",
+        "record_id": "270101-002305-1",
+        "record_type": "ns2:VehicleObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "vehicleObstructionType",
+            "value": "brokenDownVehicle"
+          }
+        ],
+        "details": [
+          "DIR Atlantique/District de Saintes/CEI de Saintes",
+          "Saintes",
+          "N137"
+        ]
+      },
+      {
+        "situation_id": "270101-002312",
+        "record_id": "270101-002312-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "DIR Centre-Est",
+          "Champagneux",
+          "D1516"
+        ]
+      },
+      {
+        "situation_id": "270101-002316",
+        "record_id": "270101-002316-1",
         "record_type": "ns2:VehicleObstruction",
         "category": "obstacle",
         "active": true,
@@ -2173,7 +2442,7 @@
         "subtypes": [
           {
             "field": "originalNumberOfLanes",
-            "value": "4"
+            "value": "3"
           },
           {
             "field": "vehicleObstructionType",
@@ -2182,50 +2451,14 @@
         ],
         "details": [
           "Sur 0 m",
-          "situé 413 m à l'ouest de Viaduc de la Marne",
+          "situé 565 m à l'est de Pont de Neuilly Rive Droite",
           "DIR Île-de-France"
         ]
       },
       {
-        "situation_id": "270101-001003",
-        "record_id": "270101-001003-1",
-        "record_type": "ns2:EnvironmentalObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": true,
-        "exclusion_reason": null,
-        "validity_status": "definedByValidityTimeSpec",
-        "department": "54",
-        "road": "N4",
-        "town": "Hudiviller",
-        "coordinates": [
-          6.3791647,
-          48.604
-        ],
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          }
-        ],
-        "details": [
-          "situé 3374 m à l'ouest de Aire de repos de Anthelupt",
-          "Hudiviller",
-          "N4"
-        ]
-      },
-      {
-        "situation_id": "270101-001004",
-        "record_id": "270101-001004-1",
-        "record_type": "ns2:VehicleObstruction",
+        "situation_id": "270101-002324",
+        "record_id": "270101-002324-1",
+        "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
         "active": true,
         "in_lorraine": false,
@@ -2235,82 +2468,6 @@
         "road": null,
         "town": null,
         "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          },
-          {
-            "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
-          }
-        ],
-        "details": [
-          "situé 931 m à l'ouest de Bois de Boudan",
-          "DIR Ouest/District de Saint-Brieuc/CEI de Tramain",
-          "Plestan"
-        ]
-      },
-      {
-        "situation_id": "270101-000987",
-        "record_id": "270101-000987-102",
-        "record_type": "ns2:EnvironmentalObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": true,
-        "exclusion_reason": null,
-        "validity_status": "definedByValidityTimeSpec",
-        "department": "54",
-        "road": "N4",
-        "town": "Anthelupt",
-        "coordinates": [
-          6.4161854,
-          48.591602
-        ],
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          }
-        ],
-        "details": [
-          "situé 276 m à l'ouest de Aire de repos de Anthelupt",
-          "Anthelupt",
-          "N4"
-        ]
-      },
-      {
-        "situation_id": "270101-000987",
-        "record_id": "270101-000987-1",
-        "record_type": "ns2:GeneralObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": true,
-        "exclusion_reason": null,
-        "validity_status": "definedByValidityTimeSpec",
-        "department": "54",
-        "road": "N4",
-        "town": "Anthelupt",
-        "coordinates": [
-          6.4161854,
-          48.591602
-        ],
         "subtypes": [
           {
             "field": "numberOfLanesRestricted",
@@ -2330,14 +2487,197 @@
           }
         ],
         "details": [
-          "situé 276 m à l'ouest de Aire de repos de Anthelupt",
-          "Anthelupt",
-          "N4"
+          "Chute d'un arbre à la sortie de Bourg St Maurice => Aime",
+          "situé 14936 m à l'est de Centron Nord",
+          "DIR Centre-Est/District Chambéry-Grenoble/CEI Aigueblanche"
         ]
       },
       {
-        "situation_id": "270101-001005",
-        "record_id": "270101-001005-1",
+        "situation_id": "270101-002333",
+        "record_id": "270101-002333-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "1"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "arbre sur chausséée",
+          "DIR Centre-Est",
+          "Queige"
+        ]
+      },
+      {
+        "situation_id": "270101-002341",
+        "record_id": "270101-002341-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "1"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "Arbre sur chaussee entre Ugine => Albertville.",
+          "DIR Centre-Est",
+          "Pallud"
+        ]
+      },
+      {
+        "situation_id": "270101-002339",
+        "record_id": "270101-002339-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "situé 7646 m à l'ouest de Prinquiau",
+          "DIR Ouest/District de Nantes/CEI de Savenay",
+          "Donges"
+        ]
+      },
+      {
+        "situation_id": "270101-002374",
+        "record_id": "270101-002374-1",
+        "record_type": "ns2:EnvironmentalObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": true,
+        "exclusion_reason": null,
+        "validity_status": "definedByValidityTimeSpec",
+        "department": "54",
+        "road": "",
+        "town": "Bouxières-aux-Dames",
+        "coordinates": [
+          6.1603403,
+          48.749954
+        ],
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          }
+        ],
+        "details": [
+          "situé 2542 m au sud de Custines",
+          "sur bretelle d'entrée",
+          "Bouxières-aux-Dames"
+        ]
+      },
+      {
+        "situation_id": "270101-002381",
+        "record_id": "270101-002381-1",
+        "record_type": "ns2:EnvironmentalObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": true,
+        "exclusion_reason": null,
+        "validity_status": "definedByValidityTimeSpec",
+        "department": "54",
+        "road": "",
+        "town": "Custines",
+        "coordinates": [
+          6.144499,
+          48.77776
+        ],
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          }
+        ],
+        "details": [
+          "situé 147 m au nord de Custines",
+          "sur bretelle de sortie",
+          "Custines"
+        ]
+      },
+      {
+        "situation_id": "270101-002395",
+        "record_id": "270101-002395-1",
         "record_type": "ns2:VehicleObstruction",
         "category": "obstacle",
         "active": true,
@@ -2367,15 +2707,15 @@
           }
         ],
         "details": [
-          "situé 103 m à l'est de Rohannec'h",
-          "DIR Ouest/District de Saint-Brieuc/CEI de Le Perray",
-          "Saint-Brieuc"
+          "vl en panne sens Moûtiers => Albertville sur viaduc champ du comte",
+          "situé 901 m au sud de La Léchère Nord",
+          "DIR Centre-Est/District Chambéry-Grenoble/CEI Aigueblanche"
         ]
       },
       {
-        "situation_id": "270101-001006",
-        "record_id": "270101-001006-1",
-        "record_type": "ns2:EnvironmentalObstruction",
+        "situation_id": "270101-002400",
+        "record_id": "270101-002400-1",
+        "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
         "active": true,
         "in_lorraine": false,
@@ -2387,180 +2727,44 @@
         "coordinates": null,
         "subtypes": [
           {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
             "field": "originalNumberOfLanes",
             "value": "2"
           },
           {
-            "field": "mobilityType",
-            "value": "stationary"
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
           }
         ],
         "details": [
-          "situé 6728 m à l'est de Saint-Caradec",
-          "DIR Ouest/District de Saint-Brieuc/CEI de Loudéac",
-          "Loudéac"
+          "Sur 0 m",
+          "situé 1045 m à l'ouest de Colombes",
+          "DIR Île-de-France"
         ]
       },
       {
-        "situation_id": "270101-001008",
-        "record_id": "270101-001008-1",
-        "record_type": "ns2:EnvironmentalObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          }
-        ],
-        "details": [
-          "situé 768 m à l'est de 47621",
-          "DIR Ouest/District de Saint-Brieuc/CEI de Rostrenen",
-          "Kergrist-Moëlou"
-        ]
-      },
-      {
-        "situation_id": "270101-001016",
-        "record_id": "270101-001016-1",
-        "record_type": "ns2:EnvironmentalObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          }
-        ],
-        "details": [
-          "situé 1981 m à l'est de Treffendel",
-          "DIR Ouest/District de Rennes/CEI de Pleumeleuc",
-          "Treffendel"
-        ]
-      },
-      {
-        "situation_id": "270101-001024",
-        "record_id": "270101-001024-1",
-        "record_type": "ns2:EnvironmentalObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          }
-        ],
-        "details": [
-          "situé 49 m à l'est de Aire de La Colonne-des-Trente",
-          "DIR Ouest/District de Vannes/CEI de Ploërmel",
-          "Guillac"
-        ]
-      },
-      {
-        "situation_id": "270101-001028",
-        "record_id": "270101-001028-1",
-        "record_type": "ns2:EnvironmentalObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "numberOfLanesRestricted",
-            "value": "0"
-          },
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "mobilityType",
-            "value": "stationary"
-          }
-        ],
-        "details": [
-          "situé 1368 m à l'est de Hennebont est",
-          "DIR Ouest/District de Vannes/CEI de Lorient",
-          "Kervignac"
-        ]
-      },
-      {
-        "situation_id": "270101-001031",
-        "record_id": "270101-001031-1",
+        "situation_id": "270101-002414",
+        "record_id": "270101-002414-1",
         "record_type": "ns2:EnvironmentalObstruction",
         "category": "obstacle",
         "active": true,
         "in_lorraine": true,
         "exclusion_reason": null,
         "validity_status": "definedByValidityTimeSpec",
-        "department": "54",
+        "department": "57",
         "road": "A31",
-        "town": "Bouxières-sous-Froidmont",
+        "town": "Montigny-lès-Metz",
         "coordinates": [
-          6.1110983,
-          48.95159
+          6.1411777,
+          49.104034
         ],
         "subtypes": [
           {
             "field": "numberOfLanesRestricted",
-            "value": "1"
+            "value": "0"
           },
           {
             "field": "originalNumberOfLanes",
-            "value": "2"
+            "value": "3"
           },
           {
             "field": "mobilityType",
@@ -2568,14 +2772,50 @@
           }
         ],
         "details": [
-          "situé 1682 m au nord de Lesménils",
-          "Bouxières-sous-Froidmont",
+          "situé 2359 m au sud de Metz centre",
+          "Montigny-lès-Metz",
           "A31"
         ]
       },
       {
-        "situation_id": "270101-000986",
-        "record_id": "270101-000986-1",
+        "situation_id": "270101-002416",
+        "record_id": "270101-002416-1",
+        "record_type": "ns2:EnvironmentalObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": true,
+        "exclusion_reason": null,
+        "validity_status": "definedByValidityTimeSpec",
+        "department": "57",
+        "road": "A31",
+        "town": "Augny",
+        "coordinates": [
+          6.1118674,
+          49.046906
+        ],
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          }
+        ],
+        "details": [
+          "situé 1143 m au nord de Fey",
+          "Augny",
+          "A31"
+        ]
+      },
+      {
+        "situation_id": "270101-002421",
+        "record_id": "270101-002421-1",
         "record_type": "ns2:VehicleObstruction",
         "category": "obstacle",
         "active": true,
@@ -2589,7 +2829,7 @@
         "subtypes": [
           {
             "field": "numberOfLanesRestricted",
-            "value": "1"
+            "value": "0"
           },
           {
             "field": "originalNumberOfLanes",
@@ -2605,43 +2845,14 @@
           }
         ],
         "details": [
-          "situé 7848 m à l'est de Pontorson",
-          "DIR Nord-Ouest/District Manche-Calvados/PE Saint-Lô/CEI Poilley",
-          "Précey"
+          "situé 1068 m au nord de Aire de Bordeaux Cestas",
+          "DIR Atlantique/District de Gironde/CEI de Mios",
+          "Cestas"
         ]
       },
       {
-        "situation_id": "270101-001034",
-        "record_id": "270101-001034-1",
-        "record_type": "ns2:GeneralObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
-            "field": "obstructionType",
-            "value": "incident"
-          }
-        ],
-        "details": [
-          "Branches sur la chaussée. Le patrouilleur DIR Est se rend sur place. Prudence.",
-          "situé 491 m au nord de 43278",
-          "Saône"
-        ]
-      },
-      {
-        "situation_id": "270101-001036",
-        "record_id": "270101-001036-1",
+        "situation_id": "270101-002428",
+        "record_id": "270101-002428-1",
         "record_type": "ns2:VehicleObstruction",
         "category": "obstacle",
         "active": true,
@@ -2654,8 +2865,16 @@
         "coordinates": null,
         "subtypes": [
           {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
             "field": "originalNumberOfLanes",
             "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
           },
           {
             "field": "vehicleObstructionType",
@@ -2663,14 +2882,123 @@
           }
         ],
         "details": [
-          "Sur 500 m",
-          "DIR Île-de-France",
-          "Le Kremlin-Bicêtre"
+          "VL en panne sens Bourg st M => Aime",
+          "situé 3974 m à l'est de Centron Nord",
+          "DIR Centre-Est/District Chambéry-Grenoble/CEI Aigueblanche"
         ]
       },
       {
-        "situation_id": "270101-001039",
-        "record_id": "270101-001039-1",
+        "situation_id": "270101-002410",
+        "record_id": "270101-002410-1",
+        "record_type": "ns2:VehicleObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "vehicleObstructionType",
+            "value": "brokenDownVehicle"
+          }
+        ],
+        "details": [
+          "situé 1042 m à l'est de Abbaye de Bon-Repos",
+          "DIR Ouest/District de Saint-Brieuc/CEI de Rostrenen",
+          "Saint-Gelven"
+        ]
+      },
+      {
+        "situation_id": "270101-002433",
+        "record_id": "270101-002433-1",
+        "record_type": "ns2:EnvironmentalObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": true,
+        "exclusion_reason": null,
+        "validity_status": "definedByValidityTimeSpec",
+        "department": "88",
+        "road": "N57",
+        "town": "Nomexy",
+        "coordinates": [
+          6.370288,
+          48.314194
+        ],
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          }
+        ],
+        "details": [
+          "situé 2248 m au nord de Nomexy",
+          "Nomexy",
+          "N57"
+        ]
+      },
+      {
+        "situation_id": "270101-002434",
+        "record_id": "270101-002434-1",
+        "record_type": "ns2:EnvironmentalObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": true,
+        "exclusion_reason": null,
+        "validity_status": "definedByValidityTimeSpec",
+        "department": "88",
+        "road": "N57",
+        "town": "Remiremont",
+        "coordinates": [
+          6.5482635,
+          47.995506
+        ],
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          }
+        ],
+        "details": [
+          "situé 3125 m au sud de Remiremont",
+          "Remiremont",
+          "N57"
+        ]
+      },
+      {
+        "situation_id": "270101-002438",
+        "record_id": "270101-002438-1",
         "record_type": "ns2:EnvironmentalObstruction",
         "category": "obstacle",
         "active": true,
@@ -2688,14 +3016,14 @@
           }
         ],
         "details": [
-          "Le patrouilleur DIR Est se rend sur place. Prudence.",
-          "Besain",
-          "N5"
+          "Branches sur chaussée. Prudence",
+          "situé 8152 m au sud de Plombières-les-Bains",
+          "Fougerolles"
         ]
       },
       {
-        "situation_id": "270101-000949",
-        "record_id": "270101-000949-1",
+        "situation_id": "270101-002439",
+        "record_id": "270101-002439-1",
         "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
         "active": true,
@@ -2712,10 +3040,6 @@
             "value": "0"
           },
           {
-            "field": "originalNumberOfLanes",
-            "value": "1"
-          },
-          {
             "field": "mobilityType",
             "value": "stationary"
           },
@@ -2725,15 +3049,15 @@
           }
         ],
         "details": [
-          "situé 807 m au nord de Cloyes-sur-le-Loir",
-          "DIR Nord-Ouest/District Normandie-Centre/CEI Châteaudun",
-          "Autheuil"
+          "Arbre sur chaussée",
+          "DIR Centre-Est",
+          "La Biolle"
         ]
       },
       {
-        "situation_id": "270101-001041",
-        "record_id": "270101-001041-1",
-        "record_type": "ns2:GeneralObstruction",
+        "situation_id": "270101-002441",
+        "record_id": "270101-002441-1",
+        "record_type": "ns2:EnvironmentalObstruction",
         "category": "obstacle",
         "active": true,
         "in_lorraine": false,
@@ -2755,6 +3079,202 @@
           {
             "field": "mobilityType",
             "value": "stationary"
+          }
+        ],
+        "details": [
+          "CIGT Lille",
+          "début : situé 2407 m à l'ouest de Onnaing, fin : situé 329 m à l'est de Saint-Saulve",
+          "DIR Nord/District Amiens Valenciennes/CEI la Sentinelle"
+        ]
+      },
+      {
+        "situation_id": "270101-002444",
+        "record_id": "270101-002444-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "CEI Vatan",
+          "plastique",
+          "situé 1301 m au nord de Vatan"
+        ]
+      },
+      {
+        "situation_id": "270101-002445",
+        "record_id": "270101-002445-1",
+        "record_type": "ns2:EnvironmentalObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "1"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          }
+        ],
+        "details": [
+          "CIGT Lille",
+          "début : situé 221 m à l'ouest de La Sentinelle sud, fin : situé 442 m à l'est de Denain",
+          "DIR Nord/District Amiens Valenciennes/CEI la Sentinelle"
+        ]
+      },
+      {
+        "situation_id": "270101-002446",
+        "record_id": "270101-002446-1",
+        "record_type": "ns2:EnvironmentalObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": true,
+        "exclusion_reason": null,
+        "validity_status": "definedByValidityTimeSpec",
+        "department": "57",
+        "road": "A31",
+        "town": "Yutz",
+        "coordinates": [
+          6.183611,
+          49.338196
+        ],
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          }
+        ],
+        "details": [
+          "situé 310 m au nord de Illange",
+          "Yutz",
+          "A31"
+        ]
+      },
+      {
+        "situation_id": "270101-002396",
+        "record_id": "270101-002396-1",
+        "record_type": "ns2:VehicleObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "1"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "3"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "vehicleObstructionType",
+            "value": "brokenDownVehicle"
+          }
+        ],
+        "details": [
+          "CIGT Lille",
+          "situé 4393 m au sud de Centre Commercial",
+          "DIR Nord/District Lille/CEI de Lille 4 Cantons"
+        ]
+      },
+      {
+        "situation_id": "270101-002449",
+        "record_id": "270101-002449-1",
+        "record_type": "ns2:EnvironmentalObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": true,
+        "exclusion_reason": null,
+        "validity_status": "definedByValidityTimeSpec",
+        "department": "88",
+        "road": "N66",
+        "town": "Remiremont",
+        "coordinates": [
+          6.5899663,
+          48.024925
+        ],
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          }
+        ],
+        "details": [
+          "situé 980 m à l'ouest de Col de Bussang",
+          "Remiremont",
+          "N66"
+        ]
+      },
+      {
+        "situation_id": "270101-002450",
+        "record_id": "270101-002450-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "1"
           },
           {
             "field": "obstructionType",
@@ -2762,14 +3282,84 @@
           }
         ],
         "details": [
-          "situé 418 m à l'ouest de Mauregard",
-          "DIR Nord-Ouest/District Normandie-Centre/CEI Alençon",
-          "Saint-Hilaire-le-Châtel"
+          "situé 1078 m au nord de Barrême",
+          "DIR Méditerranée/District Alpes du Sud/CEI Digne",
+          "Barrême"
         ]
       },
       {
-        "situation_id": "270101-001046",
-        "record_id": "270101-001046-1",
+        "situation_id": "270101-002451",
+        "record_id": "270101-002451-1",
+        "record_type": "ns2:GeneralObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "1"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          },
+          {
+            "field": "obstructionType",
+            "value": "obstructionOnTheRoad"
+          }
+        ],
+        "details": [
+          "situé 5197 m au sud de Le Buisson",
+          "DIR Massif-Central/District Nord/CEI Antrenas",
+          "Antrenas"
+        ]
+      },
+      {
+        "situation_id": "270101-002452",
+        "record_id": "270101-002452-1",
+        "record_type": "ns2:EnvironmentalObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          }
+        ],
+        "details": [
+          "situé 6347 m à l'ouest de Fère-Champenoise",
+          "Connantre",
+          "N4"
+        ]
+      },
+      {
+        "situation_id": "270101-002453",
+        "record_id": "270101-002453-1",
         "record_type": "ns2:VehicleObstruction",
         "category": "obstacle",
         "active": true,
@@ -2786,52 +3376,23 @@
             "value": "0"
           },
           {
-            "field": "originalNumberOfLanes",
-            "value": "2"
-          },
-          {
             "field": "mobilityType",
             "value": "stationary"
           },
           {
             "field": "vehicleObstructionType",
-            "value": "brokenDownVehicle"
+            "value": "vehicleStuck"
           }
         ],
         "details": [
-          "situé 14943 m au nord de Falaise",
-          "DIR Nord-Ouest/District Manche-Calvados/PE Caen/CEI Mondeville",
-          "Grainville-Langannerie"
+          "DIR Centre-Est",
+          "sur bretelle d'entrée",
+          "onConnector"
         ]
       },
       {
-        "situation_id": "270101-001045",
-        "record_id": "270101-001045-1",
-        "record_type": "ns2:EnvironmentalObstruction",
-        "category": "obstacle",
-        "active": true,
-        "in_lorraine": false,
-        "exclusion_reason": "outside_department",
-        "validity_status": "definedByValidityTimeSpec",
-        "department": null,
-        "road": null,
-        "town": null,
-        "coordinates": null,
-        "subtypes": [
-          {
-            "field": "originalNumberOfLanes",
-            "value": "1"
-          }
-        ],
-        "details": [
-          "Le patrouilleur DIR Est se rend sur place. Prudence.",
-          "situé 51 m au sud de 42760",
-          "Arbois"
-        ]
-      },
-      {
-        "situation_id": "270101-001047",
-        "record_id": "270101-001047-1",
+        "situation_id": "270101-001436",
+        "record_id": "270101-001436-1",
         "record_type": "ns2:GeneralObstruction",
         "category": "obstacle",
         "active": true,
@@ -2844,18 +3405,91 @@
         "coordinates": null,
         "subtypes": [
           {
-            "field": "originalNumberOfLanes",
-            "value": "1"
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
           },
           {
             "field": "obstructionType",
-            "value": "incident"
+            "value": "obstructionOnTheRoad"
           }
         ],
         "details": [
-          "Branches sur la chaussée. Le patrouilleur DIR Est se rend sur place. Prudence.",
-          "situé 3674 m au sud de 42760",
-          "Buvilly"
+          "Chute d'arbres au niveau de Lachat commune de Montcel",
+          "DIR Centre-Est",
+          "Montcel"
+        ]
+      },
+      {
+        "situation_id": "270101-002454",
+        "record_id": "270101-002454-1",
+        "record_type": "ns2:EnvironmentalObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": false,
+        "exclusion_reason": "outside_department",
+        "validity_status": "definedByValidityTimeSpec",
+        "department": null,
+        "road": null,
+        "town": null,
+        "coordinates": null,
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "2"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          }
+        ],
+        "details": [
+          "CIGT Lille",
+          "début : situé 6652 m au sud de Lesquin Zone-d'Activités, fin : situé 517 m au nord de Aire de Genech",
+          "DIR Nord/District Lille/CEI de Lille 4 Cantons"
+        ]
+      },
+      {
+        "situation_id": "270101-002457",
+        "record_id": "270101-002457-1",
+        "record_type": "ns2:EnvironmentalObstruction",
+        "category": "obstacle",
+        "active": true,
+        "in_lorraine": true,
+        "exclusion_reason": null,
+        "validity_status": "definedByValidityTimeSpec",
+        "department": "54",
+        "road": "",
+        "town": "Champigneulles",
+        "coordinates": [
+          6.160764,
+          48.72992
+        ],
+        "subtypes": [
+          {
+            "field": "numberOfLanesRestricted",
+            "value": "0"
+          },
+          {
+            "field": "originalNumberOfLanes",
+            "value": "3"
+          },
+          {
+            "field": "mobilityType",
+            "value": "stationary"
+          }
+        ],
+        "details": [
+          "situé 570 m au nord de Nancy Trois Maisons",
+          "sur bretelle de sortie",
+          "Champigneulles"
         ]
       }
     ]
