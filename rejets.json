@@ -1,33 +1,31 @@
 {
-  "generated_at": "2027-01-02T08:34:57.282716+00:00",
-  "accepted": 9,
+  "generated_at": "2027-01-02T15:46:24.693254+00:00",
+  "accepted": 6,
   "management_published_records": {
     "lane": 2
   },
   "management_published_situations": 1,
   "rejected_by_reason": {
-    "unrecognized_category": 249,
-    "outside_department": 108,
-    "inactive_or_outside_validity": 58
+    "unrecognized_category": 209,
+    "outside_department": 131,
+    "inactive_or_outside_validity": 60
   },
   "unrecognized_types": {
-    "ns2:RoadOrCarriagewayOrLaneManagement": 86,
-    "ns2:ReroutingManagement": 40,
-    "ns2:WeatherRelatedRoadConditions": 35,
-    "ns2:PoorEnvironmentConditions": 32,
+    "ns2:RoadOrCarriagewayOrLaneManagement": 92,
+    "ns2:ReroutingManagement": 45,
     "ns2:SpeedManagement": 22,
-    "ns2:GeneralNetworkManagement": 21,
+    "ns2:GeneralNetworkManagement": 20,
+    "ns2:WeatherRelatedRoadConditions": 19,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 7,
-    "ns2:NonWeatherRelatedRoadConditions": 3,
     "ns2:OperatorAction": 2,
-    "ns2:RoadsideServiceDisruption": 1
+    "ns2:RoadsideServiceDisruption": 1,
+    "ns2:NonWeatherRelatedRoadConditions": 1
   },
   "inactive_statuses": {
-    "definedByValidityTimeSpec": 56,
+    "definedByValidityTimeSpec": 58,
     "suspended": 2
   },
   "unknown_types_in_lorraine": {
-    "ns2:PoorEnvironmentConditions": 25,
     "ns2:RoadOrCarriagewayOrLaneManagement": 3
   },
   "unknown_types_in_lorraine_examples": {
@@ -77,83 +75,6 @@
           "début : situé 3355 m à l'ouest de Saint-Dié, fin : situé 618 m à l'est de Saint-Dié"
         ]
       }
-    ],
-    "ns2:PoorEnvironmentConditions": [
-      {
-        "situation_id": "270101-000451",
-        "record_id": "270101-000451-1",
-        "department": "55",
-        "road": "N4",
-        "town": "",
-        "coordinates": [
-          5.7498174,
-          48.679844
-        ],
-        "details": [
-          "début : situé 0 m à l'ouest de Lunéville Château, fin : situé 1936 m à l'est de Pagny-sur-Meuse",
-          "Pagny-sur-Meuse"
-        ]
-      },
-      {
-        "situation_id": "270101-000451",
-        "record_id": "270101-000451-2",
-        "department": "54",
-        "road": "A33",
-        "town": "",
-        "coordinates": [
-          6.374657,
-          48.60492
-        ],
-        "details": [
-          "début : situé 0 m à l'est de Nancy Laxou, fin : situé 9 m à l'ouest de Lunéville Château",
-          "GE_DIRE"
-        ]
-      },
-      {
-        "situation_id": "270101-000451",
-        "record_id": "270101-000451-3",
-        "department": "88",
-        "road": "N59",
-        "town": "",
-        "coordinates": [
-          6.821117,
-          48.403065
-        ],
-        "details": [
-          "début : situé 0 m à l'est de Lunéville, fin : situé 80 m à l'ouest de Raon-l'Étape",
-          "Raon-l'Étape"
-        ]
-      },
-      {
-        "situation_id": "270101-000451",
-        "record_id": "270101-000451-4",
-        "department": "54",
-        "road": "N4",
-        "town": "",
-        "coordinates": [
-          6.374657,
-          48.60492
-        ],
-        "details": [
-          "début : situé 1936 m à l'est de Pagny-sur-Meuse, fin : situé 0 m à l'ouest de Lunéville Château",
-          "Dombasle-sur-Meurthe"
-        ]
-      },
-      {
-        "situation_id": "270101-000451",
-        "record_id": "270101-000451-5",
-        "department": "54",
-        "road": "N52",
-        "town": "",
-        "coordinates": [
-          5.807147,
-          49.55034
-        ],
-        "details": [
-          "GE_DIRE",
-          "Mont-Saint-Martin"
-        ]
-      }
     ]
   },
   "unknown_types_inactive": {
@@ -161,12 +82,12 @@
     "ns2:ReroutingManagement": 26,
     "ns2:SpeedManagement": 6,
     "ns2:GeneralInstructionOrMessageToRoadUsers": 3,
-    "ns2:NonWeatherRelatedRoadConditions": 2,
     "ns2:WeatherRelatedRoadConditions": 1,
-    "ns2:GeneralNetworkManagement": 1
+    "ns2:GeneralNetworkManagement": 1,
+    "ns2:NonWeatherRelatedRoadConditions": 1
   },
   "unknown_types_location_rejections": {
-    "outside_department": 150
+    "outside_department": 136
   },
   "precise_department_boundaries": true,
   "boundary_file": "lorraine_departements.geojson"
